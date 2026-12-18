@@ -1,0 +1,252 @@
+[
+  {
+    "stockCode": "AKBNK",
+    "title": "AKBANK T.A.Ş.",
+    "mkkMemberOid": "4028e4a240e8d1830140e905edcd0006"
+  },
+  {
+    "stockCode": "AKSEN",
+    "title": "AKSA ENERJİ ÜRETİM A.Ş.",
+    "mkkMemberOid": "4028e4a241733d42014179341a147ddb"
+  },
+  {
+    "stockCode": "ALARK",
+    "title": "ALARKO HOLDİNG A.Ş.",
+    "mkkMemberOid": "4028e4a241462fd80141500c738e36be"
+  },
+  {
+    "stockCode": "AEFES",
+    "title": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
+    "mkkMemberOid": "4028e4a140e95bea0140ed2fde10009d"
+  },
+  {
+    "stockCode": "ASELS",
+    "title": "ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a1413b7ef401413bc2251e0047"
+  },
+  {
+    "stockCode": "ASTOR",
+    "title": "ASTOR ENERJİ A.Ş.",
+    "mkkMemberOid": "8acae2c562329bd10164405fe6c17996"
+  },
+  {
+    "stockCode": "BTCIM",
+    "title": "BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a140e95be70140ee07044700eb"
+  },
+  {
+    "stockCode": "BIMAS",
+    "title": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
+    "mkkMemberOid": "4028e4a140e95be70140ee1b7b030119"
+  },
+  {
+    "stockCode": "BRSAN",
+    "title": "BORUSAN BİRLEŞİK BORU FABRİKALARI SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed7201412ac9ca5d06e6"
+  },
+  {
+    "stockCode": "CCOLA",
+    "title": "COCA-COLA İÇECEK A.Ş.",
+    "mkkMemberOid": "4028e4a140ee35c00140ee586bdd0034"
+  },
+  {
+    "stockCode": "CVKMD",
+    "title": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "8acae2c586d22c510187381ba299429a"
+  },
+  {
+    "stockCode": "CWENE",
+    "title": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.",
+    "mkkMemberOid": "8acae2c56faf888c016fd6c2036e0a5d"
+  },
+  {
+    "stockCode": "CANTE",
+    "title": "ÇAN2 TERMİK A.Ş.",
+    "mkkMemberOid": "8acae2c578080f31017811f4dca6032d"
+  },
+  {
+    "stockCode": "CIMSA",
+    "title": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a240ee866c0140f1f64bdb0014"
+  },
+  {
+    "stockCode": "DOAS",
+    "title": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a240e8d16e0140e951bf04007b"
+  },
+  {
+    "stockCode": "ECILC",
+    "title": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a1415f4d99014160034b683108"
+  },
+  {
+    "stockCode": "EKGYO",
+    "title": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+    "mkkMemberOid": "4028e4a2422d9a780142513cda5b232e"
+  },
+  {
+    "stockCode": "ENERY",
+    "title": "ENERYA ENERJİ A.Ş.",
+    "mkkMemberOid": "4028e4a241733d4201417937d4337e22"
+  },
+  {
+    "stockCode": "ENKAI",
+    "title": "ENKA İNŞAAT VE SANAYİ A.Ş.",
+    "mkkMemberOid": "4028e4a240e95dc90140ed3883fe0093"
+  },
+  {
+    "stockCode": "EREGL",
+    "title": "EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.",
+    "mkkMemberOid": "4028e4a240e95dc90140ede4c12a0133"
+  },
+  {
+    "stockCode": "FROTO",
+    "title": "FORD OTOMOTİV SANAYİ A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed71014106890fae0138"
+  },
+  {
+    "stockCode": "GUBRF",
+    "title": "GÜBRE FABRİKALARI T.A.Ş.",
+    "mkkMemberOid": "4028e4a241733d4a01417989f3760a4d"
+  },
+  {
+    "stockCode": "GLRMK",
+    "title": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.",
+    "mkkMemberOid": "4028e4a1416e696301416f392897603f"
+  },
+  {
+    "stockCode": "SAHOL",
+    "title": "HACI ÖMER SABANCI HOLDİNG A.Ş.",
+    "mkkMemberOid": "4028e4a240ee37a90140ee50087e000b"
+  },
+  {
+    "stockCode": "HEKTS",
+    "title": "HEKTAŞ TİCARET T.A.Ş.",
+    "mkkMemberOid": "4028e4a140ee35c00140ee5d194a0055"
+  },
+  {
+    "stockCode": "KRDMD",
+    "title": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed7201412ace3ada0707"
+  },
+  {
+    "stockCode": "KCHOL",
+    "title": "KOÇ HOLDİNG A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed710140f2f4d6c70039"
+  },
+  {
+    "stockCode": "MAVI",
+    "title": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a141733b5101417ea9aae11fec"
+  },
+  {
+    "stockCode": "MGROS",
+    "title": "MİGROS TİCARET A.Ş.",
+    "mkkMemberOid": "4028e4a141462df2014150162e1c3424"
+  },
+  {
+    "stockCode": "OYAKC",
+    "title": "OYAK ÇİMENTO FABRİKALARI A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed720140f32377aa016c"
+  },
+  {
+    "stockCode": "PGSUS",
+    "title": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+    "mkkMemberOid": "4028e4a2422d9a78014232e751bc22a4"
+  },
+  {
+    "stockCode": "PETKM",
+    "title": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
+    "mkkMemberOid": "4028e4a240f2ef470141165c566a03e4"
+  },
+  {
+    "stockCode": "SASA",
+    "title": "SASA POLYESTER SANAYİ A.Ş.",
+    "mkkMemberOid": "4028e4a240ee866c0140f20abd9500cc"
+  },
+  {
+    "stockCode": "TAVHL",
+    "title": "TAV HAVALİMANLARI HOLDİNG A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed720140f31195ef010e"
+  },
+  {
+    "stockCode": "TOASO",
+    "title": "TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed710140f328bed700a5"
+  },
+  {
+    "stockCode": "TRMET",
+    "title": "TR ANADOLU METAL MADENCİLİK İŞLETMELERİ A.Ş.",
+    "mkkMemberOid": "4028e4a2422d9a6e0142bd921d307a6d"
+  },
+  {
+    "stockCode": "TCELL",
+    "title": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş.",
+    "mkkMemberOid": "4028e4a1486ec80a0148c55510d71d31"
+  },
+  {
+    "stockCode": "TUPRS",
+    "title": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed720140f37f139c01bc"
+  },
+  {
+    "stockCode": "TRALT",
+    "title": "TÜRK ALTIN İŞLETMELERİ A.Ş.",
+    "mkkMemberOid": "4028e4a2422d9a6e0142bd91d3687a69"
+  },
+  {
+    "stockCode": "THYAO",
+    "title": "TÜRK HAVA YOLLARI A.O.",
+    "mkkMemberOid": "4028e4a140f2ed720140f376bebb01a7"
+  },
+  {
+    "stockCode": "GARAN",
+    "title": "TÜRKİYE GARANTİ BANKASI A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed720140f37cb2a601b7"
+  },
+  {
+    "stockCode": "HALKB",
+    "title": "TÜRKİYE HALK BANKASI A.Ş.",
+    "mkkMemberOid": "1DE05DAA82C3073AE0530A4A622A2EBD"
+  },
+  {
+    "stockCode": "ISCTR",
+    "title": "TÜRKİYE İŞ BANKASI A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed7201411682b0cb05c6"
+  },
+  {
+    "stockCode": "TSKB",
+    "title": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed710140f3831c6300fd"
+  },
+  {
+    "stockCode": "TURSG",
+    "title": "TÜRKİYE SİGORTA A.Ş.",
+    "mkkMemberOid": "4028e4a140e95be70140ee2f466d0159"
+  },
+  {
+    "stockCode": "SISE",
+    "title": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
+    "mkkMemberOid": "4028e4a140f2ed710140f385d5690102"
+  },
+  {
+    "stockCode": "VAKBN",
+    "title": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
+    "mkkMemberOid": "4028e4a1415f4d9b01415fe3340f36e4"
+  },
+  {
+    "stockCode": "TTKOM",
+    "title": "TÜRK TELEKOMÜNİKASYON A.Ş.",
+    "mkkMemberOid": "4028e4a241e538ab0141ea9c96912c8b"
+  },
+  {
+    "stockCode": "ULKER",
+    "title": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
+    "mkkMemberOid": "4028e4a14184e9c901419801438a422b"
+  },
+  {
+    "stockCode": "YKBNK",
+    "title": "YAPI VE KREDİ BANKASI A.Ş.",
+    "mkkMemberOid": "4028e4a240f2ef4c01412ae6d6630538"
+  }
+]

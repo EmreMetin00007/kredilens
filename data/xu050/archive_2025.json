@@ -1,0 +1,2410 @@
+{
+  "source": "https://www.kap.org.tr/tr/bildirim-sorgu",
+  "dates": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "corrections_through": "2026-12-17",
+  "results": [
+    {
+      "publishDate": "10.12.2025 18:11:12",
+      "disclosureIndex": 1525691,
+      "stockCodes": "MAVI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "27.11.2025 18:10:53",
+      "disclosureIndex": 1520888,
+      "stockCodes": "TRMET",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "14.11.2025 18:20:09",
+      "disclosureIndex": 1517052,
+      "stockCodes": "BTCIM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.11.2025 18:10:55",
+      "disclosureIndex": 1515783,
+      "stockCodes": "TRALT",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.11.2025 23:42:26",
+      "disclosureIndex": 1515146,
+      "stockCodes": "ASTOR",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.11.2025 20:11:03",
+      "disclosureIndex": 1514897,
+      "stockCodes": "BIMAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.11.2025 19:45:47",
+      "disclosureIndex": 1514868,
+      "stockCodes": "CANTE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.11.2025 19:00:40",
+      "disclosureIndex": 1514777,
+      "stockCodes": "AKSEN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.11.2025 18:30:59",
+      "disclosureIndex": 1514588,
+      "stockCodes": "DOAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.11.2025 18:30:54",
+      "disclosureIndex": 1514585,
+      "stockCodes": "ENERY",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 23:22:53",
+      "disclosureIndex": 1513604,
+      "stockCodes": "ALARK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 22:19:48",
+      "disclosureIndex": 1513578,
+      "stockCodes": "PGSUS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 22:08:08",
+      "disclosureIndex": 1513574,
+      "stockCodes": "CVKMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 21:32:56",
+      "disclosureIndex": 1513567,
+      "stockCodes": "BRSAN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 20:01:48",
+      "disclosureIndex": 1513512,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 20:01:29",
+      "disclosureIndex": 1513511,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 19:01:52",
+      "disclosureIndex": 1513443,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 18:59:29",
+      "disclosureIndex": 1513438,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 18:58:42",
+      "disclosureIndex": 1513432,
+      "stockCodes": "ENKAI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 18:38:31",
+      "disclosureIndex": 1513388,
+      "stockCodes": "GLRMK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 18:30:14",
+      "disclosureIndex": 1513356,
+      "stockCodes": "GUBRF",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 18:16:01",
+      "disclosureIndex": 1513265,
+      "stockCodes": "ULKER",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.11.2025 18:12:25",
+      "disclosureIndex": 1513220,
+      "stockCodes": "SISE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": "DUZELTILEN"
+    },
+    {
+      "publishDate": "07.11.2025 08:02:36",
+      "disclosureIndex": 1512543,
+      "stockCodes": "THYAO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.11.2025 20:04:21",
+      "disclosureIndex": 1512496,
+      "stockCodes": "MGROS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.11.2025 18:25:59",
+      "disclosureIndex": 1512420,
+      "stockCodes": "KRDMA, KRDMB, KRDMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.11.2025 18:24:02",
+      "disclosureIndex": 1512413,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.11.2025 18:19:41",
+      "disclosureIndex": 1512392,
+      "stockCodes": "TCELL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.11.2025 18:15:22",
+      "disclosureIndex": 1512353,
+      "stockCodes": "KCHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.11.2025 18:10:11",
+      "disclosureIndex": 1512339,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.11.2025 07:35:41",
+      "disclosureIndex": 1511943,
+      "stockCodes": "PETKM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.11.2025 21:00:32",
+      "disclosureIndex": 1511899,
+      "stockCodes": "HEKTS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.11.2025 19:42:34",
+      "disclosureIndex": 1511858,
+      "stockCodes": "AEFES",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.11.2025 18:33:36",
+      "disclosureIndex": 1511818,
+      "stockCodes": "FROTO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.11.2025 19:35:56",
+      "disclosureIndex": 1511351,
+      "stockCodes": "TTKOM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.11.2025 18:37:58",
+      "disclosureIndex": 1511313,
+      "stockCodes": "ASELS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.11.2025 18:31:10",
+      "disclosureIndex": 1511302,
+      "stockCodes": "CCOLA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.11.2025 18:16:14",
+      "disclosureIndex": 1511255,
+      "stockCodes": "SAHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.11.2025 19:19:10",
+      "disclosureIndex": 1510796,
+      "stockCodes": "OYAKC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.11.2025 19:09:22",
+      "disclosureIndex": 1510787,
+      "stockCodes": "TOASO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.11.2025 18:15:52",
+      "disclosureIndex": 1510674,
+      "stockCodes": "SASA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.10.2025 18:53:41",
+      "disclosureIndex": 1510233,
+      "stockCodes": "CWENE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.10.2025 18:28:03",
+      "disclosureIndex": 1510181,
+      "stockCodes": "CIMSA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.10.2025 18:19:22",
+      "disclosureIndex": 1510162,
+      "stockCodes": "TUPRS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.10.2025 18:11:44",
+      "disclosureIndex": 1510126,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.10.2025 18:10:22",
+      "disclosureIndex": 1510109,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.10.2025 08:01:38",
+      "disclosureIndex": 1509642,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.10.2025 08:01:13",
+      "disclosureIndex": 1509641,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.10.2025 20:34:49",
+      "disclosureIndex": 1509538,
+      "stockCodes": "ECILC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.10.2025 08:00:25",
+      "disclosureIndex": 1508775,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.10.2025 08:00:08",
+      "disclosureIndex": 1508774,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "27.10.2025 18:33:41",
+      "disclosureIndex": 1508470,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "27.10.2025 18:32:43",
+      "disclosureIndex": 1508468,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "23.10.2025 18:15:48",
+      "disclosureIndex": 1507407,
+      "stockCodes": "TAVHL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "23.10.2025 18:15:23",
+      "disclosureIndex": 1507402,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "23.10.2025 18:15:09",
+      "disclosureIndex": 1507401,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "20.10.2025 18:12:22",
+      "disclosureIndex": 1506134,
+      "stockCodes": "EREGL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "20.10.2025 07:34:24",
+      "disclosureIndex": 1505620,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "20.10.2025 07:33:31",
+      "disclosureIndex": 1505617,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "17.09.2025 18:12:33",
+      "disclosureIndex": 1490659,
+      "stockCodes": "MAVI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "19.08.2025 19:04:20",
+      "disclosureIndex": 1480893,
+      "stockCodes": "BTCIM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "19.08.2025 18:31:04",
+      "disclosureIndex": 1480802,
+      "stockCodes": "DOAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "19.08.2025 18:12:05",
+      "disclosureIndex": 1480657,
+      "stockCodes": "SASA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 22:57:36",
+      "disclosureIndex": 1480330,
+      "stockCodes": "HEKTS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 20:58:19",
+      "disclosureIndex": 1480267,
+      "stockCodes": "ALARK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 20:10:53",
+      "disclosureIndex": 1480229,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 20:10:34",
+      "disclosureIndex": 1480228,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 18:55:33",
+      "disclosureIndex": 1480094,
+      "stockCodes": "ASTOR",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 18:31:12",
+      "disclosureIndex": 1480034,
+      "stockCodes": "ENERY",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 18:21:23",
+      "disclosureIndex": 1480002,
+      "stockCodes": "TRMET",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.08.2025 18:16:23",
+      "disclosureIndex": 1479968,
+      "stockCodes": "ULKER",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "16.08.2025 02:46:26",
+      "disclosureIndex": 1479546,
+      "stockCodes": "CVKMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "15.08.2025 20:31:30",
+      "disclosureIndex": 1479473,
+      "stockCodes": "BRSAN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "15.08.2025 19:42:57",
+      "disclosureIndex": 1479433,
+      "stockCodes": "GUBRF",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "15.08.2025 19:42:45",
+      "disclosureIndex": 1479432,
+      "stockCodes": "ENKAI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "15.08.2025 18:19:41",
+      "disclosureIndex": 1479289,
+      "stockCodes": "SISE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "15.08.2025 18:17:20",
+      "disclosureIndex": 1479283,
+      "stockCodes": "GLRMK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "14.08.2025 20:21:13",
+      "disclosureIndex": 1478794,
+      "stockCodes": "BIMAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "13.08.2025 20:10:41",
+      "disclosureIndex": 1477891,
+      "stockCodes": "TTKOM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "13.08.2025 18:47:34",
+      "disclosureIndex": 1477828,
+      "stockCodes": "SAHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "13.08.2025 18:45:10",
+      "disclosureIndex": 1477817,
+      "stockCodes": "TCELL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "13.08.2025 18:18:18",
+      "disclosureIndex": 1477669,
+      "stockCodes": "PGSUS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": "DUZENLENEN"
+    },
+    {
+      "publishDate": "12.08.2025 23:43:08",
+      "disclosureIndex": 1477177,
+      "stockCodes": "AEFES",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.08.2025 20:49:43",
+      "disclosureIndex": 1477134,
+      "stockCodes": "MGROS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.08.2025 18:57:26",
+      "disclosureIndex": 1477063,
+      "stockCodes": "PGSUS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": "DUZELTILEN"
+    },
+    {
+      "publishDate": "12.08.2025 18:42:51",
+      "disclosureIndex": 1477038,
+      "stockCodes": "CWENE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.08.2025 19:42:06",
+      "disclosureIndex": 1476236,
+      "stockCodes": "TRALT",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.08.2025 18:40:43",
+      "disclosureIndex": 1476089,
+      "stockCodes": "CCOLA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.08.2025 18:52:13",
+      "disclosureIndex": 1475466,
+      "stockCodes": "CANTE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.08.2025 19:12:47",
+      "disclosureIndex": 1475240,
+      "stockCodes": "ECILC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.08.2025 18:51:23",
+      "disclosureIndex": 1475197,
+      "stockCodes": "KRDMA, KRDMB, KRDMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.08.2025 18:38:16",
+      "disclosureIndex": 1475175,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.08.2025 18:38:02",
+      "disclosureIndex": 1475174,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.08.2025 22:00:56",
+      "disclosureIndex": 1474295,
+      "stockCodes": "AKSEN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": "DUZENLENEN"
+    },
+    {
+      "publishDate": "07.08.2025 20:00:49",
+      "disclosureIndex": 1474191,
+      "stockCodes": "AKSEN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": "DUZELTILEN"
+    },
+    {
+      "publishDate": "07.08.2025 19:40:20",
+      "disclosureIndex": 1474145,
+      "stockCodes": "OYAKC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.08.2025 18:12:01",
+      "disclosureIndex": 1474013,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.08.2025 18:10:22",
+      "disclosureIndex": 1474005,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.08.2025 07:34:48",
+      "disclosureIndex": 1473428,
+      "stockCodes": "PETKM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.08.2025 18:12:26",
+      "disclosureIndex": 1473202,
+      "stockCodes": "EREGL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.08.2025 22:44:37",
+      "disclosureIndex": 1472697,
+      "stockCodes": "CIMSA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.08.2025 19:33:50",
+      "disclosureIndex": 1472637,
+      "stockCodes": "ASELS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.08.2025 19:15:36",
+      "disclosureIndex": 1472624,
+      "stockCodes": "THYAO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.08.2025 18:12:28",
+      "disclosureIndex": 1472535,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.08.2025 18:11:15",
+      "disclosureIndex": 1472523,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.07.2025 18:16:13",
+      "disclosureIndex": 1470523,
+      "stockCodes": "KCHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.07.2025 08:02:34",
+      "disclosureIndex": 1469241,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.07.2025 08:02:13",
+      "disclosureIndex": 1469240,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.07.2025 19:56:17",
+      "disclosureIndex": 1469124,
+      "stockCodes": "FROTO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.07.2025 18:10:33",
+      "disclosureIndex": 1468852,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.07.2025 18:10:28",
+      "disclosureIndex": 1468849,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.07.2025 18:10:15",
+      "disclosureIndex": 1468847,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.07.2025 08:40:22",
+      "disclosureIndex": 1468013,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.07.2025 23:25:51",
+      "disclosureIndex": 1468001,
+      "stockCodes": "TAVHL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.07.2025 18:33:39",
+      "disclosureIndex": 1467923,
+      "stockCodes": "TUPRS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.07.2025 18:15:23",
+      "disclosureIndex": 1467850,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.07.2025 18:15:09",
+      "disclosureIndex": 1467846,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.07.2025 23:30:29",
+      "disclosureIndex": 1467464,
+      "stockCodes": "TOASO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "21.07.2025 07:32:29",
+      "disclosureIndex": 1464868,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "21.07.2025 07:30:11",
+      "disclosureIndex": 1464865,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 2,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.06.2025 18:11:12",
+      "disclosureIndex": 1448284,
+      "stockCodes": "BTCIM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.06.2025 18:17:21",
+      "disclosureIndex": 1447001,
+      "stockCodes": "MAVI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.06.2025 18:11:09",
+      "disclosureIndex": 1445357,
+      "stockCodes": "TRMET",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.05.2025 20:10:30",
+      "disclosureIndex": 1443388,
+      "stockCodes": "GUBRF",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "26.05.2025 18:28:07",
+      "disclosureIndex": 1442076,
+      "stockCodes": "GLRMK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": "DUZENLENEN"
+    },
+    {
+      "publishDate": "22.05.2025 18:11:36",
+      "disclosureIndex": 1441174,
+      "stockCodes": "TRALT",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.05.2025 19:49:08",
+      "disclosureIndex": 1437983,
+      "stockCodes": "AKSEN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.05.2025 19:37:55",
+      "disclosureIndex": 1437949,
+      "stockCodes": "GLRMK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": "DUZELTILEN"
+    },
+    {
+      "publishDate": "12.05.2025 18:42:50",
+      "disclosureIndex": 1437772,
+      "stockCodes": "CANTE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.05.2025 18:32:54",
+      "disclosureIndex": 1437725,
+      "stockCodes": "DOAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.05.2025 18:30:59",
+      "disclosureIndex": 1437694,
+      "stockCodes": "ENERY",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.05.2025 18:15:05",
+      "disclosureIndex": 1437560,
+      "stockCodes": "SASA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.05.2025 01:39:25",
+      "disclosureIndex": 1437066,
+      "stockCodes": "CVKMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.05.2025 01:37:42",
+      "disclosureIndex": 1437035,
+      "stockCodes": "ALARK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 22:44:35",
+      "disclosureIndex": 1437005,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 22:44:15",
+      "disclosureIndex": 1437004,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 19:33:48",
+      "disclosureIndex": 1436905,
+      "stockCodes": "KRDMA, KRDMB, KRDMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 19:20:34",
+      "disclosureIndex": 1436886,
+      "stockCodes": "ECILC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 19:10:21",
+      "disclosureIndex": 1436853,
+      "stockCodes": "TCELL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 18:38:59",
+      "disclosureIndex": 1436793,
+      "stockCodes": "SISE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 18:28:05",
+      "disclosureIndex": 1436758,
+      "stockCodes": "ENKAI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 18:27:18",
+      "disclosureIndex": 1436753,
+      "stockCodes": "CWENE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 18:22:41",
+      "disclosureIndex": 1436732,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 18:22:21",
+      "disclosureIndex": 1436731,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "09.05.2025 18:16:20",
+      "disclosureIndex": 1436683,
+      "stockCodes": "ULKER",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.05.2025 20:03:23",
+      "disclosureIndex": 1435892,
+      "stockCodes": "PGSUS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.05.2025 20:01:12",
+      "disclosureIndex": 1435886,
+      "stockCodes": "BIMAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.05.2025 18:11:20",
+      "disclosureIndex": 1435711,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.05.2025 18:10:10",
+      "disclosureIndex": 1435704,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.05.2025 07:32:51",
+      "disclosureIndex": 1435204,
+      "stockCodes": "PETKM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "08.05.2025 01:57:15",
+      "disclosureIndex": 1435195,
+      "stockCodes": "BRSAN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.05.2025 21:23:32",
+      "disclosureIndex": 1435136,
+      "stockCodes": "AEFES",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.05.2025 18:48:28",
+      "disclosureIndex": 1435069,
+      "stockCodes": "MGROS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.05.2025 18:37:40",
+      "disclosureIndex": 1435056,
+      "stockCodes": "TTKOM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.05.2025 18:20:26",
+      "disclosureIndex": 1434981,
+      "stockCodes": "SAHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.05.2025 19:08:08",
+      "disclosureIndex": 1434351,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.05.2025 18:31:29",
+      "disclosureIndex": 1434303,
+      "stockCodes": "CCOLA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.05.2025 18:13:04",
+      "disclosureIndex": 1434266,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "02.05.2025 20:04:18",
+      "disclosureIndex": 1433090,
+      "stockCodes": "HEKTS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.04.2025 21:20:19",
+      "disclosureIndex": 1432441,
+      "stockCodes": "OYAKC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.04.2025 21:14:35",
+      "disclosureIndex": 1432433,
+      "stockCodes": "ASTOR",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.04.2025 18:15:41",
+      "disclosureIndex": 1431952,
+      "stockCodes": "KCHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.04.2025 20:16:52",
+      "disclosureIndex": 1431221,
+      "stockCodes": "CIMSA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.04.2025 19:12:11",
+      "disclosureIndex": 1431170,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.04.2025 18:43:25",
+      "disclosureIndex": 1431134,
+      "stockCodes": "FROTO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.04.2025 18:42:42",
+      "disclosureIndex": 1431132,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.04.2025 18:30:43",
+      "disclosureIndex": 1431115,
+      "stockCodes": "ASELS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.04.2025 18:21:36",
+      "disclosureIndex": 1431089,
+      "stockCodes": "TUPRS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.04.2025 18:12:29",
+      "disclosureIndex": 1431038,
+      "stockCodes": "EREGL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.04.2025 19:17:27",
+      "disclosureIndex": 1430488,
+      "stockCodes": "TOASO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.04.2025 18:20:09",
+      "disclosureIndex": 1430405,
+      "stockCodes": "THYAO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.04.2025 18:10:32",
+      "disclosureIndex": 1430355,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.04.2025 18:10:07",
+      "disclosureIndex": 1430354,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.04.2025 08:04:32",
+      "disclosureIndex": 1429874,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.04.2025 08:04:09",
+      "disclosureIndex": 1429873,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "25.04.2025 18:15:25",
+      "disclosureIndex": 1429678,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "25.04.2025 18:15:10",
+      "disclosureIndex": 1429676,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "24.04.2025 18:16:45",
+      "disclosureIndex": 1429192,
+      "stockCodes": "TAVHL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "21.04.2025 18:32:02",
+      "disclosureIndex": 1428244,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "21.04.2025 18:21:50",
+      "disclosureIndex": 1428213,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 1,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.04.2025 20:55:56",
+      "disclosureIndex": 1424617,
+      "stockCodes": "BTCIM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.03.2025 19:35:12",
+      "disclosureIndex": 1415138,
+      "stockCodes": "GUBRF",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "25.03.2025 18:53:42",
+      "disclosureIndex": 1411605,
+      "stockCodes": "TRMET",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.03.2025 18:26:35",
+      "disclosureIndex": 1408001,
+      "stockCodes": "MAVI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "14.03.2025 18:58:30",
+      "disclosureIndex": 1407071,
+      "stockCodes": "TRALT",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.03.2025 03:36:06",
+      "disclosureIndex": 1405458,
+      "stockCodes": "CVKMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.03.2025 01:20:10",
+      "disclosureIndex": 1405425,
+      "stockCodes": "ECILC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.03.2025 00:15:21",
+      "disclosureIndex": 1405385,
+      "stockCodes": "BIMAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.03.2025 23:36:55",
+      "disclosureIndex": 1405247,
+      "stockCodes": "CANTE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.03.2025 21:00:31",
+      "disclosureIndex": 1404904,
+      "stockCodes": "HEKTS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.03.2025 20:10:00",
+      "disclosureIndex": 1404749,
+      "stockCodes": "CWENE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.03.2025 18:39:32",
+      "disclosureIndex": 1404567,
+      "stockCodes": "ENERY",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "11.03.2025 03:13:16",
+      "disclosureIndex": 1403943,
+      "stockCodes": "ALARK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.03.2025 18:17:23",
+      "disclosureIndex": 1403497,
+      "stockCodes": "TTKOM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.03.2025 18:15:21",
+      "disclosureIndex": 1403480,
+      "stockCodes": "ULKER",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "10.03.2025 18:10:57",
+      "disclosureIndex": 1403423,
+      "stockCodes": "GLRMK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.03.2025 23:58:12",
+      "disclosureIndex": 1402779,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.03.2025 23:57:53",
+      "disclosureIndex": 1402778,
+      "stockCodes": "EKGYO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "07.03.2025 20:28:36",
+      "disclosureIndex": 1402671,
+      "stockCodes": "KRDMA, KRDMB, KRDMD",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.03.2025 07:35:10",
+      "disclosureIndex": 1401155,
+      "stockCodes": "PETKM",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.03.2025 00:39:11",
+      "disclosureIndex": 1401143,
+      "stockCodes": "MGROS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.03.2025 23:26:29",
+      "disclosureIndex": 1401122,
+      "stockCodes": "ENKAI",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "05.03.2025 20:41:33",
+      "disclosureIndex": 1401085,
+      "stockCodes": "AEFES",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.03.2025 20:16:00",
+      "disclosureIndex": 1400452,
+      "stockCodes": "PGSUS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.03.2025 20:10:41",
+      "disclosureIndex": 1400442,
+      "stockCodes": "CCOLA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.03.2025 07:30:19",
+      "disclosureIndex": 1399719,
+      "stockCodes": "SASA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.03.2025 23:35:34",
+      "disclosureIndex": 1399579,
+      "stockCodes": "OYAKC",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.03.2025 19:28:12",
+      "disclosureIndex": 1399066,
+      "stockCodes": "AKSEN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.03.2025 18:59:05",
+      "disclosureIndex": 1398985,
+      "stockCodes": "SAHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "03.03.2025 18:16:44",
+      "disclosureIndex": 1398789,
+      "stockCodes": "ASTOR",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.02.2025 18:30:54",
+      "disclosureIndex": 1397489,
+      "stockCodes": "DOAS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.02.2025 08:00:12",
+      "disclosureIndex": 1396940,
+      "stockCodes": "THYAO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "27.02.2025 23:52:52",
+      "disclosureIndex": 1396902,
+      "stockCodes": "CIMSA",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "27.02.2025 19:34:03",
+      "disclosureIndex": 1396804,
+      "stockCodes": "SISE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "27.02.2025 18:56:06",
+      "disclosureIndex": 1396778,
+      "stockCodes": "TCELL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "25.02.2025 19:01:37",
+      "disclosureIndex": 1395813,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "25.02.2025 18:57:47",
+      "disclosureIndex": 1395808,
+      "stockCodes": "HALKB, THL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "25.02.2025 18:49:33",
+      "disclosureIndex": 1395801,
+      "stockCodes": "ASELS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "21.02.2025 19:26:23",
+      "disclosureIndex": 1394894,
+      "stockCodes": "BRSAN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.02.2025 18:16:56",
+      "disclosureIndex": 1393799,
+      "stockCodes": "KCHOL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "18.02.2025 18:16:10",
+      "disclosureIndex": 1393795,
+      "stockCodes": "TAVHL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "17.02.2025 22:32:27",
+      "disclosureIndex": 1393507,
+      "stockCodes": "FROTO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "17.02.2025 19:42:35",
+      "disclosureIndex": 1393481,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "17.02.2025 18:26:35",
+      "disclosureIndex": 1393446,
+      "stockCodes": "TUPRS",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.02.2025 22:07:52",
+      "disclosureIndex": 1392360,
+      "stockCodes": "TOASO",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.02.2025 20:49:11",
+      "disclosureIndex": 1392350,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.02.2025 18:19:41",
+      "disclosureIndex": 1392292,
+      "stockCodes": "EREGL",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.02.2025 18:12:26",
+      "disclosureIndex": 1392277,
+      "stockCodes": "ISATR, ISBTR, ISCTR, ISKUR, TIB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "06.02.2025 20:26:42",
+      "disclosureIndex": 1390345,
+      "stockCodes": "TVB, VAKBN",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.02.2025 18:59:27",
+      "disclosureIndex": 1389274,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "04.02.2025 18:33:59",
+      "disclosureIndex": 1389257,
+      "stockCodes": "TSK, TSKB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.01.2025 08:04:46",
+      "disclosureIndex": 1386919,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "31.01.2025 08:04:11",
+      "disclosureIndex": 1386918,
+      "stockCodes": "YKB, YKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.01.2025 18:15:20",
+      "disclosureIndex": 1386666,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "30.01.2025 18:15:07",
+      "disclosureIndex": 1386664,
+      "stockCodes": "AKBNK",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.01.2025 18:10:32",
+      "disclosureIndex": 1385928,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "29.01.2025 18:10:09",
+      "disclosureIndex": 1385927,
+      "stockCodes": "GARAN, TGB",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.01.2025 18:58:41",
+      "disclosureIndex": 1385472,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "28.01.2025 18:30:04",
+      "disclosureIndex": 1385437,
+      "stockCodes": "TURSG",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2024,
+      "period": 4,
+      "modifyStatus": null
+    },
+    {
+      "publishDate": "12.01.2026 19:37:09",
+      "disclosureIndex": 1541081,
+      "stockCodes": "SISE",
+      "disclosureClass": "FR",
+      "subject": "Finansal Rapor",
+      "year": 2025,
+      "period": 3,
+      "modifyStatus": "DUZENLENEN"
+    }
+  ]
+}

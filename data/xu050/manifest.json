@@ -1,0 +1,3689 @@
+{
+  "as_of": "2026-12-17",
+  "index": "https://www.kap.org.tr/tr/Endeksler",
+  "index_sha256": "96d4c3898695671eba3d8331f28dc43b49333c430745646e6ff147f115ae9599",
+  "records": [
+    {
+      "ticker": "AKBNK",
+      "name": "AKBANK T.A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d1830140e905edcd0006&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1551576",
+          "changed": null,
+          "published_at": "2026-02-02T18:27:24+03:00"
+        },
+        {
+          "id": "1551575",
+          "changed": null,
+          "published_at": "2026-02-02T18:25:46+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "AKBNK",
+      "name": "AKBANK T.A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d1830140e905edcd0006&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1598264",
+          "changed": null,
+          "published_at": "2026-04-28T18:15:51+03:00"
+        },
+        {
+          "id": "1598259",
+          "changed": null,
+          "published_at": "2026-04-28T18:15:32+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "AKBNK",
+      "name": "AKBANK T.A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d1830140e905edcd0006&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1637885",
+          "changed": null,
+          "published_at": "2026-07-28T18:15:32+03:00"
+        },
+        {
+          "id": "1637884",
+          "changed": null,
+          "published_at": "2026-07-28T18:15:15+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "AKBNK",
+      "name": "AKBANK T.A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d1830140e905edcd0006&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1688326",
+          "changed": null,
+          "published_at": "2026-10-27T18:15:42+03:00"
+        },
+        {
+          "id": "1688323",
+          "changed": null,
+          "published_at": "2026-10-27T18:15:30+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "AKSEN",
+      "name": "AKSA ENERJİ ÜRETİM A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d42014179341a147ddb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566681",
+          "changed": null,
+          "published_at": "2026-03-05T19:29:00+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f588019cbec1a5ea6baf",
+      "financial_sha256": "7e2252bd5ac9e8fdceefc7832ee54b2b250dafc4df0777d69f7a4f138ca4200c",
+      "pdf_sha256": "90512d89ebcfcb9d00c0fcce0206bd45eb2247bc9fc7d77d082903b7d6a70175"
+    },
+    {
+      "ticker": "AKSEN",
+      "name": "AKSA ENERJİ ÜRETİM A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d42014179341a147ddb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605544",
+          "changed": null,
+          "published_at": "2026-05-11T19:44:03+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e17a58f0e7850",
+      "financial_sha256": "34adad7f4bc73c32b6105901149eb5eb8c0a9bb73c97995c440d879abb744f3f",
+      "pdf_sha256": "2e37b25d9b901459a74ff3117a33b31b9c1844346bd0d80c663e29bea9c53e91"
+    },
+    {
+      "ticker": "AKSEN",
+      "name": "AKSA ENERJİ ÜRETİM A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d42014179341a147ddb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1649524",
+          "changed": null,
+          "published_at": "2026-08-13T19:16:09+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f019ffbb646d31787",
+      "financial_sha256": "f9ed6d57dbec5c13d33cd9b299fbd3d7960dc7ad4b15d16a9c027c14957b58d2",
+      "pdf_sha256": "fbe8ac55218bab0333105ed8e2cce82c403cb220cd172ee1369599e5f7841ece"
+    },
+    {
+      "ticker": "AKSEN",
+      "name": "AKSA ENERJİ ÜRETİM A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d42014179341a147ddb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695812",
+          "changed": null,
+          "published_at": "2026-11-09T19:29:00+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5d01a1c11a5e1424f1",
+      "financial_sha256": "1fbeceab5a35042a567e00346666a03b0e4e7b6880b54104d5c8606d926ce979",
+      "pdf_sha256": "31ab90fb9a2965e27e86dd7ddf550d74b78301798c37f9744e323b70e1004400"
+    },
+    {
+      "ticker": "ALARK",
+      "name": "ALARKO HOLDİNG A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241462fd80141500c738e36be&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1570170",
+          "changed": null,
+          "published_at": "2026-03-11T04:06:01+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9cc9d177019cda60e97900bc",
+      "financial_sha256": "9fda42e75d1e60a18f170592778162bb84c5a37e5d485fec658b2dd191500010",
+      "pdf_sha256": "b27136808e213b280f2c2665b573a1819ace0b5d7b0720f3f0a75d974b39c227"
+    },
+    {
+      "ticker": "ALARK",
+      "name": "ALARKO HOLDİNG A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241462fd80141500c738e36be&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605770",
+          "changed": null,
+          "published_at": "2026-05-11T22:10:14+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e1857b2a16a5c",
+      "financial_sha256": "b3456e8c4419533fecb9a2ecc20090382ad72b65c109ffb4c78f65bc56d0b587",
+      "pdf_sha256": "c9c4d26c1ba1584947f89df8b6841ff80fa858765f85ee01a6ad122960e692d8"
+    },
+    {
+      "ticker": "ALARK",
+      "name": "ALARKO HOLDİNG A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241462fd80141500c738e36be&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1653272",
+          "changed": null,
+          "published_at": "2026-08-19T23:29:44+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a01bae129e05d4",
+      "financial_sha256": "12e1a702f11361248f118682901bdcb0174c556178a5358ceaab8e73bc192072",
+      "pdf_sha256": "8f80a7f12481a547149e4662b296757b9e5b2fdd5538d17bf3534b00551ad534"
+    },
+    {
+      "ticker": "ALARK",
+      "name": "ALARKO HOLDİNG A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241462fd80141500c738e36be&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695921",
+          "changed": null,
+          "published_at": "2026-11-09T20:38:07+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1c15d8041089b",
+      "financial_sha256": "a0cf58f05109551370159f45a03c14f03f85789927c414eaa615a6a15c079b7d",
+      "pdf_sha256": "c73849fe3cdf6cd33a47ed2fa6ca31b83cbbb1f3db164839caee6b64ffd058af"
+    },
+    {
+      "ticker": "AEFES",
+      "name": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95bea0140ed2fde10009d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566776",
+          "changed": null,
+          "published_at": "2026-03-05T23:54:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f588019cbf9594137827",
+      "financial_sha256": "9c2f17db7a981a4471a88b025a4d3a1f05990bf3fe189bd803ec1597d7e7f24a",
+      "pdf_sha256": "6a6586f20ec365b9813f6aeb263432fde9868f61ff9bb91621fbb7924708507b"
+    },
+    {
+      "ticker": "AEFES",
+      "name": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95bea0140ed2fde10009d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1601482",
+          "changed": null,
+          "published_at": "2026-05-05T22:34:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019df998df17105a",
+      "financial_sha256": "3e5479801341dfd4c85a2b9a003eba9bf87ec4cf262b5da9997274f8227e6517",
+      "pdf_sha256": "eb79e180341e623d8e943d44bed165292d5d38e4159d577b0d58449e53b81eb1"
+    },
+    {
+      "ticker": "AEFES",
+      "name": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95bea0140ed2fde10009d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1648261",
+          "changed": null,
+          "published_at": "2026-08-11T22:11:50+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddc019ff2009ad11493",
+      "financial_sha256": "dce2dc7f038919ca4fbce14ea8eef4e4ee8b86e3e94c651fc3f9f2fe059435d5",
+      "pdf_sha256": "3551739cf6a1ef1e96f9c507930a61ca07875cfd88f5c60b629253045128342a"
+    },
+    {
+      "ticker": "AEFES",
+      "name": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95bea0140ed2fde10009d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1692843",
+          "changed": null,
+          "published_at": "2026-11-04T21:53:47+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1a7e5182550fc",
+      "financial_sha256": "3ba99ec6e42b9f6c0f106f0622ff08917b49d59b0587af418d0125103254b28f",
+      "pdf_sha256": "43e7b878046d7f11250cac7dd149304237ab5330264400ba14e926cff67f2210"
+    },
+    {
+      "ticker": "ASELS",
+      "name": "ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1413b7ef401413bc2251e0047&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1561039",
+          "changed": null,
+          "published_at": "2026-02-24T18:27:36+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f588019c9013a93861e2",
+      "financial_sha256": "009a51e4169dc50dc68128765372613a11f5692dac5ad97a51e790da5b27f239",
+      "pdf_sha256": "ee1c1fe35c45c23409d274db531af3d65178b4891a7a3e6c5700007fb436d0dd"
+    },
+    {
+      "ticker": "ASELS",
+      "name": "ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1413b7ef401413bc2251e0047&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1598316",
+          "changed": null,
+          "published_at": "2026-04-28T18:31:38+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019dd4491f673f25",
+      "financial_sha256": "9d41ee65ab0ae9e15bbd2f899393ab04c9d60393a78cc4b06f9bbd370806ac77",
+      "pdf_sha256": "102dbb51ebbfc400caee0f0b957a54a881f0f836576e1f8a1bf2d726daa0bef1"
+    },
+    {
+      "ticker": "ASELS",
+      "name": "ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1413b7ef401413bc2251e0047&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1643141",
+          "changed": null,
+          "published_at": "2026-08-04T18:39:41+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc40019fcd5c3b0b7297",
+      "financial_sha256": "f1676cbdb55236bea377f8f95d8770eab7b6589c71a2ec0c6135eb43babcfa53",
+      "pdf_sha256": "beb9caaf2ded18481644d0a5d0f1072233e02f7a9d6bfcf4130c5cdea2fd3f58"
+    },
+    {
+      "ticker": "ASELS",
+      "name": "ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1413b7ef401413bc2251e0047&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1688432",
+          "changed": null,
+          "published_at": "2026-10-27T18:34:03+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da16c7fe501a17df6956f2be0",
+      "financial_sha256": "f7da62d9586f86c5dadf40d40bcbec1864b2f7604cf4637982c5aea358b7c916",
+      "pdf_sha256": "0429b99673419939199e6b5c6713761cb95db48967e0bca7aecc331b8b19708b"
+    },
+    {
+      "ticker": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c562329bd10164405fe6c17996&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1557972",
+          "changed": null,
+          "published_at": "2026-02-17T21:33:39+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c4c12c8019c6c0d8a6c104a",
+      "financial_sha256": "f431f14fea8d2ffc0238f138bdc9ba3d20a320f61e8e3a394e8ecbfa6fc557e6",
+      "pdf_sha256": "4ff6672cc8be3ded5e73d72488f627abee634995df8c0e0764f983812c82c2b9"
+    },
+    {
+      "ticker": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c562329bd10164405fe6c17996&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605802",
+          "changed": null,
+          "published_at": "2026-05-11T22:38:31+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d3019e1763c74a1312",
+      "financial_sha256": "9d2f35ac8a7e546bb2d583306b28fd03dde01af4e8d9e1690cd7dbc7763812a0",
+      "pdf_sha256": "ed4f98cf2eb240f74d5414c3914bf01ebcef72d4ed5f1d35002d46f0fb122b8a"
+    },
+    {
+      "ticker": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c562329bd10164405fe6c17996&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1651644",
+          "changed": null,
+          "published_at": "2026-08-17T22:05:26+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc4001a0109e85c70349",
+      "financial_sha256": "546b83015c7f3dffe58863522a026a1234a502b99036fc40b28a2ae9048cede9",
+      "pdf_sha256": "0ce0893f1dec89a994bf68fd1d00b52e7e17b3a8a3e05ca1ebc479f2feda5faa"
+    },
+    {
+      "ticker": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c562329bd10164405fe6c17996&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1696065",
+          "changed": null,
+          "published_at": "2026-11-09T22:42:46+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1c17eb6820ce9",
+      "financial_sha256": "6619ae6604be08cb4a43c9a70a92a48ef331b32750fb443c046164a1960330b3",
+      "pdf_sha256": "e2e0f861d2e40d5cc4d82d704dbbfc7ccb1c0ed061b1f7c4144aa603f0636b79"
+    },
+    {
+      "ticker": "BTCIM",
+      "name": "BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee07044700eb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1560069",
+          "changed": null,
+          "published_at": "2026-02-20T22:18:50+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c4c12c4019c7c4935eb51f5",
+      "financial_sha256": "6753fd408eb9f78818576d793d92ee6ea3cef2f4630bddbbf505b60dddffb61e",
+      "pdf_sha256": "13068fcbde48d56c313b2a80768c8588ca0979f05433d3bd97883c0c7b27d0a4"
+    },
+    {
+      "ticker": "BTCIM",
+      "name": "BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee07044700eb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1616506",
+          "changed": null,
+          "published_at": "2026-06-11T23:58:22+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9e9b8d9c019eb8749ba4325d",
+      "financial_sha256": "cbee709db7776fcc3c79768d1a46997aa0255398ec1d461f1ceb73b473b5edd5",
+      "pdf_sha256": "8001c40ebab11e23c96fa63f8ec1bd18cc35dfa9ae6f461227ff1b9c5f511a2c"
+    },
+    {
+      "ticker": "BTCIM",
+      "name": "BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee07044700eb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1671645",
+          "changed": null,
+          "published_at": "2026-10-02T19:56:09+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca0b8418501a0fceb113c177f",
+      "financial_sha256": "a29642fb435c35af780a48db17cdf1f6e584dfdf97201d45c7c7626147401eea",
+      "pdf_sha256": "6157d6802e282ce686b3e5630d525dc0a6c58ff458215478c7250bb0d42affd9"
+    },
+    {
+      "ticker": "BTCIM",
+      "name": "BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee07044700eb&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1704017",
+          "changed": null,
+          "published_at": "2026-11-30T22:11:32+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a22dd8ffb66169",
+      "financial_sha256": "9c610441ce392db1d0b08e73a0ddeba750e3b9a30da70ebb7ff80d80337561e7",
+      "pdf_sha256": "22a037ca8e8c368574aed48d9c41cc27f9f4b15ae3c649d405bbce50409dd267"
+    },
+    {
+      "ticker": "BIMAS",
+      "name": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee1b7b030119&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1570150",
+          "changed": null,
+          "published_at": "2026-03-11T01:05:45+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9cc9d32c019cd9a7d82e3f56",
+      "financial_sha256": "a9babdf66bc527cde96868c8576d29f7e44ff5bf7892cba55e4a25bd9f71c13b",
+      "pdf_sha256": "5e35316e2f9117d27983e9444f1c1962ed2e9d85ca006ecdbc9321b6a0acad19"
+    },
+    {
+      "ticker": "BIMAS",
+      "name": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee1b7b030119&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605794",
+          "changed": null,
+          "published_at": "2026-05-11T22:34:33+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e187e27260135",
+      "financial_sha256": "1a0e3a8f68798c394c92c7880d3627270a2d6062cdbde0189649edb6082d37a2",
+      "pdf_sha256": "dc4d82a2d102752384059621c735d8baad3b5e280246425605a1ecfcde15519f"
+    },
+    {
+      "ticker": "BIMAS",
+      "name": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee1b7b030119&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1651656",
+          "changed": null,
+          "published_at": "2026-08-17T22:35:30+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc4001a010eec8f10efb",
+      "financial_sha256": "8f1fbc2d027aca51b7ef8ccde02c3e7d80296b04b5b6e2a73d5bd05723fd8e47",
+      "pdf_sha256": "538413c076172a322b09800b264cba2cd606ed930084fa09c6d934885ff68f41"
+    },
+    {
+      "ticker": "BIMAS",
+      "name": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee1b7b030119&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695704",
+          "changed": null,
+          "published_at": "2026-11-09T19:01:10+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5d01a1c09d20077e6a",
+      "financial_sha256": "3caf4501a078f71694522b32f1cc7e0375642e7c7415193c46e3a419dbca1e4c",
+      "pdf_sha256": "e6677045dc8c1d2ef58c1cf859506939d41074608245a90d0a2734b4f447e13f"
+    },
+    {
+      "ticker": "BRSAN",
+      "name": "BORUSAN BİRLEŞİK BORU FABRİKALARI SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ac9ca5d06e6&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1562310",
+          "changed": null,
+          "published_at": "2026-02-26T22:41:43+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f589019c9b21a2a84328",
+      "financial_sha256": "aa7f20d6d646dbec9e6ea7e318cadf2a422c13a7d588af41cbb41d6b8e5b9f5d",
+      "pdf_sha256": "c696fe7198c48337e2c038eb8adb7f1811536dce7ab2be2b4684a159928dbe4e"
+    },
+    {
+      "ticker": "BRSAN",
+      "name": "BORUSAN BİRLEŞİK BORU FABRİKALARI SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ac9ca5d06e6&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1602881",
+          "changed": null,
+          "published_at": "2026-05-07T22:39:43+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c8019e03b0c796795e",
+      "financial_sha256": "6acbb801e25779dcf7b2bf2102413e9a33ec5206c763af28c86eb156bf69a2e2",
+      "pdf_sha256": "e579dfc01caa79341db7db41057b4a9b3261d6b205200b65a7a6e435488012c8"
+    },
+    {
+      "ticker": "BRSAN",
+      "name": "BORUSAN BİRLEŞİK BORU FABRİKALARI SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ac9ca5d06e6&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1645858",
+          "changed": null,
+          "published_at": "2026-08-07T21:30:37+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc40019fdd3a7cc51e76",
+      "financial_sha256": "5b340b096e7c3992385f4c1267ec6c18dd99aff4a80fea4d7cbf373a7fea7a1b",
+      "pdf_sha256": "cf87661145d75dff232fdee9e592b361e289f66b53ec721d291ce440a7edca9c"
+    },
+    {
+      "ticker": "BRSAN",
+      "name": "BORUSAN BİRLEŞİK BORU FABRİKALARI SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ac9ca5d06e6&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1694465",
+          "changed": null,
+          "published_at": "2026-11-06T21:20:50+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1b1cfa1396a4e",
+      "financial_sha256": "923c9bd9002286879c3519f43afc20b9a398380d2a9e08f5542e5e0ed58ea581",
+      "pdf_sha256": "1c52d143d4f83f47d0f72f892cc2fd2aa918db6023723f585f8e85016f3f53a1"
+    },
+    {
+      "ticker": "CCOLA",
+      "name": "COCA-COLA İÇECEK A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee586bdd0034&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1565234",
+          "changed": null,
+          "published_at": "2026-03-03T19:28:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f588019cb46129db263d",
+      "financial_sha256": "ee7e583ca3896932449616d4ded079e71e929580a633c1427b30fc0b5222db96",
+      "pdf_sha256": "db2f5d0043f444446aa3f53ee91e60d97a27a181ea5d0593c049fd37d281bcbc"
+    },
+    {
+      "ticker": "CCOLA",
+      "name": "COCA-COLA İÇECEK A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee586bdd0034&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1600770",
+          "changed": null,
+          "published_at": "2026-05-04T18:40:30+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c8019df362f80025cc",
+      "financial_sha256": "c2dad77321a7de6e1616080936279b1721761be1fa3d78c90668af9b136a87fd",
+      "pdf_sha256": "78510bc9829b35ec5145fa8f024afb7b8afdad1081e4204c21ca392357092528"
+    },
+    {
+      "ticker": "CCOLA",
+      "name": "COCA-COLA İÇECEK A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee586bdd0034&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1647076",
+          "changed": null,
+          "published_at": "2026-08-10T18:47:39+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc40019fec34f84f1de1",
+      "financial_sha256": "a90aab4e627163c5b16c19fa6ae03f195b02504fe04ecb282863ef442429ed5a",
+      "pdf_sha256": "973617c0defda97f5ac5bf2f294a9034af93c691a71f532d58edf7f2038e415b"
+    },
+    {
+      "ticker": "CCOLA",
+      "name": "COCA-COLA İÇECEK A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee586bdd0034&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1691889",
+          "changed": null,
+          "published_at": "2026-11-03T18:42:31+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1a15b6e876d87",
+      "financial_sha256": "3e34cb4998dbb3056b146f4592731822b5a31faf71efc956ff4052de92c65786",
+      "pdf_sha256": "a81d909750717cf11c3f5b4b78300b9c4e9315a9dcb4756eb47aafda4dd522de"
+    },
+    {
+      "ticker": "CVKMD",
+      "name": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c586d22c510187381ba299429a&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1557982",
+          "changed": null,
+          "published_at": "2026-02-17T22:00:18+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c4c12c8019c6cbc79903768",
+      "financial_sha256": "ff54272216febadf37f4b4ef20e90e74e09b91ef20a016e3eab8fbe355320507",
+      "pdf_sha256": "bd198198f99c287912fc3e83a563c49ee6c4034cbae0a821b73fad4a938bf66a"
+    },
+    {
+      "ticker": "CVKMD",
+      "name": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c586d22c510187381ba299429a&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605892",
+          "changed": null,
+          "published_at": "2026-05-12T00:45:57+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e18fa7c6c26f3",
+      "financial_sha256": "205d40d92a73f284306d0b92cdffbffd50a56bc760c93b44569b8ac77cbef3b7",
+      "pdf_sha256": "c2eb42db8be8162154907aa9206143c87801169bed64948a98edb2c06fa92805"
+    },
+    {
+      "ticker": "CVKMD",
+      "name": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c586d22c510187381ba299429a&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1650961",
+          "changed": null,
+          "published_at": "2026-08-17T01:03:56+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a00c841afb6127",
+      "financial_sha256": "f0a16ce228007383cb1b386ce7a0120609fb25626bd80a14b21e8f4e40c2c73b",
+      "pdf_sha256": "ffd1f9cbe98ae853e095ab6203269667b3ee6b5a112788394ac0923202383a3b"
+    },
+    {
+      "ticker": "CVKMD",
+      "name": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c586d22c510187381ba299429a&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1687049",
+          "changed": null,
+          "published_at": "2026-10-26T01:15:45+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca16c7de501a1751f963504cc",
+      "financial_sha256": "f1e749aff619c2b405421b3eb13c9c6be1dfce34e2c8e7172f1d4692f01a8511",
+      "pdf_sha256": "abd15a14220c04f89af70a508415a5363b47f8f512e51a82c5a8b09d5a8bca81"
+    },
+    {
+      "ticker": "CWENE",
+      "name": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c56faf888c016fd6c2036e0a5d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1554382",
+          "changed": null,
+          "published_at": "2026-02-07T20:38:25+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9b827483019c391f12f37071",
+      "financial_sha256": "73fc192340693381778fd449d1f7a6eedce1a18608d32599158e8c8c77fc41c4",
+      "pdf_sha256": "91bcd715ad62e377d780977634517b1d4956318feb125fd66e8b9fc4080b96f6"
+    },
+    {
+      "ticker": "CWENE",
+      "name": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c56faf888c016fd6c2036e0a5d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1596879",
+          "changed": null,
+          "published_at": "2026-04-22T19:02:23+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d3019db5a5001a7b09",
+      "financial_sha256": "ea19dac7ca27baebf22df6cdc3009548e71627bcad626f1643f759ffc8cea679",
+      "pdf_sha256": "3865578b6443fb44945779856b31f121cb36c75678d6c8098d2cdae95682199e"
+    },
+    {
+      "ticker": "CWENE",
+      "name": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c56faf888c016fd6c2036e0a5d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1638962",
+          "changed": null,
+          "published_at": "2026-07-29T18:53:43+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019fae27b3727578",
+      "financial_sha256": "47d3b1193e690d5d3e8c71f2de8a4e36f8a97feefe41dcf1d9e8a1c7bad423d9",
+      "pdf_sha256": "1f3d51ae9e57341a6874bb74d0bd65cf90bea5d81ceca4909effebc1be2b4367"
+    },
+    {
+      "ticker": "CWENE",
+      "name": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c56faf888c016fd6c2036e0a5d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695509",
+          "changed": null,
+          "published_at": "2026-11-09T18:30:44+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1bf8dd56d5550",
+      "financial_sha256": "80dc327c65728bac1a032d93799afb56ab97d63a4469522645b3f4ad6f10a8be",
+      "pdf_sha256": "6780bd8efb6f64daee9df4276f9f107a4058d046db0f3db24857ceddd39c1651"
+    },
+    {
+      "ticker": "CANTE",
+      "name": "ÇAN2 TERMİK A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c578080f31017811f4dca6032d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1571119",
+          "changed": null,
+          "published_at": "2026-03-11T21:43:27+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9cc9d32c019cdd77e1fb1d37",
+      "financial_sha256": "bd0684b8f15054d93d31b6d62917e9efab9c1fd0797d0f67436b06302dff48c9",
+      "pdf_sha256": "bf94c3405d5e0cf1297eed62da618b83bb70b2a967d44dec8c6498eef77551cd"
+    },
+    {
+      "ticker": "CANTE",
+      "name": "ÇAN2 TERMİK A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c578080f31017811f4dca6032d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605294",
+          "changed": null,
+          "published_at": "2026-05-11T18:39:54+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c8019e178c77cb3baf",
+      "financial_sha256": "98a650fc7062edcf760a3af6309839329cbcc52ac47d9a32b1799c13719578fb",
+      "pdf_sha256": "b80acefaf553b134e2df96bf1e4177cace4d3930f72027287fff182cadb55821"
+    },
+    {
+      "ticker": "CANTE",
+      "name": "ÇAN2 TERMİK A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c578080f31017811f4dca6032d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1653162",
+          "changed": null,
+          "published_at": "2026-08-19T21:13:24+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc4001a01b1622b76dcf",
+      "financial_sha256": "c3394263a49db10eb5a3b44ac7487cab6ce93156a100ff1a034d825c310016e3",
+      "pdf_sha256": "738223944d18ad3ad7edc5306489569275afe554d15b7ba20f2b7e233420d1b6"
+    },
+    {
+      "ticker": "CANTE",
+      "name": "ÇAN2 TERMİK A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=8acae2c578080f31017811f4dca6032d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1696074",
+          "changed": null,
+          "published_at": "2026-11-09T22:50:40+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5d01a1c17beab62eaa",
+      "financial_sha256": "02dd317c2bc599bc1fdbef30e87b12605200f48a61180e29cbdd398cda1120ea",
+      "pdf_sha256": "f90bf06aa2538d6085cc15060f13412e3565b6bf571075a2963dfa93bdd2a091"
+    },
+    {
+      "ticker": "CIMSA",
+      "name": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f1f64bdb0014&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1562156",
+          "changed": null,
+          "published_at": "2026-02-26T19:19:27+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019c9a7d27017e32",
+      "financial_sha256": "7888ad317f813ffd6eed34cbb954428f16baae93b0e17f8adee72bda68be9940",
+      "pdf_sha256": "9f5f815e1598b12956b1dd627e64cbf4cdd22eb05c9ea9750f9f7ef072d1bcc9"
+    },
+    {
+      "ticker": "CIMSA",
+      "name": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f1f64bdb0014&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1599010",
+          "changed": null,
+          "published_at": "2026-04-29T19:37:38+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019dda072c257e7e",
+      "financial_sha256": "12d4156d8a9a9e58e07ae40793ace6a8b9620cb54223ed27dfdc44b92cbf7ee3",
+      "pdf_sha256": "42b049eedf7a9ae8dc7c01ad3ef32ccff448962c14f05f8a2df27c829a706dc9"
+    },
+    {
+      "ticker": "CIMSA",
+      "name": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f1f64bdb0014&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1642509",
+          "changed": null,
+          "published_at": "2026-08-03T20:25:52+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019fc898c22f1ae9",
+      "financial_sha256": "db3739041b576effbf65d474375e6c566fd2b8a365ce01e633367f42061c157b",
+      "pdf_sha256": "6463afa6f37e4b60d910907e19c82c2eee6ed30a2d0fdadb7a9d9b038cd273e2"
+    },
+    {
+      "ticker": "CIMSA",
+      "name": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f1f64bdb0014&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1687687",
+          "changed": null,
+          "published_at": "2026-10-26T21:10:35+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca16c7de401a1795c92ed4953",
+      "financial_sha256": "a22f24d44247c06f3b73422a59a5f6bb7d7819070310119fcc8079c4273c4858",
+      "pdf_sha256": "d3935f10cf6c6ff95bdb185782c25253d79f20c67c17d95ae3d097edb4bf82ca"
+    },
+    {
+      "ticker": "DOAS",
+      "name": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d16e0140e951bf04007b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1563087",
+          "changed": null,
+          "published_at": "2026-02-27T20:01:08+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019c9fb20bf06aec",
+      "financial_sha256": "28d7d3bf3b53290a2382bdbe432d83a92b2866d69070d3b1655f45e50b6d1588",
+      "pdf_sha256": "36bbfeb0444709b64f1bbdf3c4df4fd6b1bb1f249c1ca5bcf9a3f144fa68ce0b"
+    },
+    {
+      "ticker": "DOAS",
+      "name": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d16e0140e951bf04007b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605233",
+          "changed": null,
+          "published_at": "2026-05-11T18:31:59+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e1679d5cf29dd",
+      "financial_sha256": "9b91c5723f7fe9b9eff4c12a6606855ae6425c74665ed5f4b3c08a33935b0afe",
+      "pdf_sha256": "37726377bb902260b7e3dbb404452833aa1b94bafcc9154c3498c97833b90417"
+    },
+    {
+      "ticker": "DOAS",
+      "name": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d16e0140e951bf04007b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1652985",
+          "changed": null,
+          "published_at": "2026-08-19T18:43:41+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc4001a0194ad84611fb",
+      "financial_sha256": "f107075b0fe307f1d2dba9b8641b0963bfbcf131b12b0a69e5894a4007a0d0e4",
+      "pdf_sha256": "f6807b07df2e6d3cfd37f8a6b25ab8f3044c3965870ad50a5b741a0f842ca1b3"
+    },
+    {
+      "ticker": "DOAS",
+      "name": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e8d16e0140e951bf04007b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695518",
+          "changed": null,
+          "published_at": "2026-11-09T18:31:18+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1c0474f4c3857",
+      "financial_sha256": "f17993525b58f82190161facf73a42cf0fbcb6b548c00a1fb707c69d2d95486e",
+      "pdf_sha256": "c046970e405034ed3e61b820acbd26d76aad78995de1be6d1ad15584346f9e0f"
+    },
+    {
+      "ticker": "ECILC",
+      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d99014160034b683108&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1564740",
+          "changed": null,
+          "published_at": "2026-03-03T00:57:27+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019cb07573cc5378",
+      "financial_sha256": "e8c2050d1070c4d71eb8b511adf552559a2106b238aa6465959de0cd8a229be1",
+      "pdf_sha256": "b6c8b5530809bdb0358c324616ce3c25ea14af657d08bd9712b94f9f8cc15e41"
+    },
+    {
+      "ticker": "ECILC",
+      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d99014160034b683108&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1603692",
+          "changed": null,
+          "published_at": "2026-05-08T18:50:49+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e0840111f4929",
+      "financial_sha256": "256b1c701b243cf96aaf4ff9945bfa3c76f70a7d04b6d69bd27d2613094b6241",
+      "pdf_sha256": "04a857363dfdca43cc28b1f9c58025b7d6243839641f7270079af36e60be8544"
+    },
+    {
+      "ticker": "ECILC",
+      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d99014160034b683108&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1644862",
+          "changed": null,
+          "published_at": "2026-08-07T00:15:42+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019fd8d7ad342290",
+      "financial_sha256": "319090acd29bce887d7101677b9649fe0ba39c831c89dc0d3622719a72af84e3",
+      "pdf_sha256": "2d2277cb63a4c2426548043a6e3b0e413272f32b8b174283df091091c17cca92"
+    },
+    {
+      "ticker": "ECILC",
+      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d99014160034b683108&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1688487",
+          "changed": null,
+          "published_at": "2026-10-27T19:07:39+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da16c7fe501a17dd4da2820f2",
+      "financial_sha256": "f81305cbdea941913ea961e066ed55f2ff85202c80970806f3d91a6a3e2678c7",
+      "pdf_sha256": "a2c210381c3a5f36d24d16c94040fad1ab156f0233d414f76e212039e2d76e15"
+    },
+    {
+      "ticker": "EKGYO",
+      "name": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a780142513cda5b232e&disclosureClass=FR",
+      "exclusion": "GYO",
+      "disclosures": [
+        {
+          "id": "1567858",
+          "changed": null,
+          "published_at": "2026-03-07T00:31:28+03:00"
+        },
+        {
+          "id": "1567857",
+          "changed": null,
+          "published_at": "2026-03-07T00:30:56+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "EKGYO",
+      "name": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a780142513cda5b232e&disclosureClass=FR",
+      "exclusion": "GYO",
+      "disclosures": [
+        {
+          "id": "1605818",
+          "changed": null,
+          "published_at": "2026-05-11T22:59:41+03:00"
+        },
+        {
+          "id": "1605817",
+          "changed": null,
+          "published_at": "2026-05-11T22:59:24+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "EKGYO",
+      "name": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a780142513cda5b232e&disclosureClass=FR",
+      "exclusion": "GYO",
+      "disclosures": [
+        {
+          "id": "1650702",
+          "changed": null,
+          "published_at": "2026-08-14T20:24:47+03:00"
+        },
+        {
+          "id": "1650701",
+          "changed": null,
+          "published_at": "2026-08-14T20:24:12+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "EKGYO",
+      "name": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a780142513cda5b232e&disclosureClass=FR",
+      "exclusion": "GYO",
+      "disclosures": [
+        {
+          "id": "1694500",
+          "changed": null,
+          "published_at": "2026-11-07T01:01:20+03:00"
+        },
+        {
+          "id": "1694499",
+          "changed": null,
+          "published_at": "2026-11-07T01:00:57+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "ENERY",
+      "name": "ENERYA ENERJİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4201417937d4337e22&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1597840",
+          "changed": null,
+          "published_at": "2026-04-27T22:09:52+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019dcfe2c78c0f98",
+      "financial_sha256": "de1e79ba19c7acbf23b1cc7586c84d2114fa4adb397696f1256f48a79f5d3725",
+      "pdf_sha256": "3fce16940481fc360a2a8f45f66d91923a2b90c6112c033fb358b321e3683108"
+    },
+    {
+      "ticker": "ENERY",
+      "name": "ENERYA ENERJİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4201417937d4337e22&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605215",
+          "changed": null,
+          "published_at": "2026-05-11T18:30:08+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e172578012b5b",
+      "financial_sha256": "865b1484f03afcf1a5f81252c88bb48f0d2a4837cfd7adee87540ec8f68b5777",
+      "pdf_sha256": "01b43b3463729e05d4938e51b0db2bfa2b6499cf3bb909ddce26ca0400c72e0e"
+    },
+    {
+      "ticker": "ENERY",
+      "name": "ENERYA ENERJİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4201417937d4337e22&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1649682",
+          "changed": null,
+          "published_at": "2026-08-13T20:20:18+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019ffbcce42220b4",
+      "financial_sha256": "659db0911324c50cc22326634af854b310d4bf0a80913eef03828c3c16a24f45",
+      "pdf_sha256": "a91d789a6c663f542e22d8f8d1887d718b4c84906734e1b32af2f15845bee54d"
+    },
+    {
+      "ticker": "ENERY",
+      "name": "ENERYA ENERJİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4201417937d4337e22&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1694281",
+          "changed": null,
+          "published_at": "2026-11-06T18:30:52+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1b08971db55c6",
+      "financial_sha256": "641921979ba317cad5eca43611147a3412ff613c1df9af194b6f1a775465f849",
+      "pdf_sha256": "a34ca0792e57aeb52950fd3e9e155968d0de9dc284aab080afcc055c204fedaf"
+    },
+    {
+      "ticker": "ENKAI",
+      "name": "ENKA İNŞAAT VE SANAYİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ed3883fe0093&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566104",
+          "changed": null,
+          "published_at": "2026-03-04T21:45:34+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f589019cb99e695c19c2",
+      "financial_sha256": "0d213c1e678d4ecb96cbeedc270d2b39bcd6884dcfd7d18273c0db9af97587e3",
+      "pdf_sha256": "3c5166724d2b3d75211d227690e5c363ae5e3b4a4d0b548094271ae1b36f63a7"
+    },
+    {
+      "ticker": "ENKAI",
+      "name": "ENKA İNŞAAT VE SANAYİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ed3883fe0093&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1603543",
+          "changed": null,
+          "published_at": "2026-05-08T18:12:50+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e074f1c2d203c",
+      "financial_sha256": "dde4caa031f04a6f52660cb75eb278f1da28557e1862785b5bff1f8d679ee040",
+      "pdf_sha256": "c8983e46a3e72f757d596dc7d6bc9ab594cdd5bfb9fc371b4113005871b70404"
+    },
+    {
+      "ticker": "ENKAI",
+      "name": "ENKA İNŞAAT VE SANAYİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ed3883fe0093&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1650586",
+          "changed": null,
+          "published_at": "2026-08-14T19:22:25+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a000cd57cd1acb",
+      "financial_sha256": "08b747071763db595e7a75ea174a091d1281f3cda57e9c69fcec33607f960a49",
+      "pdf_sha256": "8fd8b8c1c785343a23345008a9be7a6354c1ad5d1c374e4f1c980fa0c613c337"
+    },
+    {
+      "ticker": "ENKAI",
+      "name": "ENKA İNŞAAT VE SANAYİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ed3883fe0093&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1694275",
+          "changed": null,
+          "published_at": "2026-11-06T18:30:12+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1b0c2e1df626e",
+      "financial_sha256": "253082f7b16dcea8e6d1a0a7ba22b0f76b63fddfa92cc3acc6983ed749a66ae5",
+      "pdf_sha256": "9fb4001713663e734072adfba124da83657e7fbdcdc68f2c5564e4b8d2c90104"
+    },
+    {
+      "ticker": "EREGL",
+      "name": "EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ede4c12a0133&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1557665",
+          "changed": null,
+          "published_at": "2026-02-17T18:18:33+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c4c12c1019c6b10f3eb6f93",
+      "financial_sha256": "25d463aba6a1a21a28f2bfe3998d641cd86f1ef35b207a9329ad55493a42ea74",
+      "pdf_sha256": "4121290f9a0921dc270de46c223fc4ff9bf84ce4a619ebd20239a23a46ee0aef"
+    },
+    {
+      "ticker": "EREGL",
+      "name": "EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ede4c12a0133&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1598405",
+          "changed": null,
+          "published_at": "2026-04-28T20:12:13+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019dd3c055282c47",
+      "financial_sha256": "fd7c60da5dae19c0a5335211ad73690713d70a8cd0ee951196c3d2318b9ac81e",
+      "pdf_sha256": "836f2d201d4b540fe6c08b0f51e8b3176b39fddc45d207468bc33f90d8758ff5"
+    },
+    {
+      "ticker": "EREGL",
+      "name": "EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ede4c12a0133&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1644583",
+          "changed": null,
+          "published_at": "2026-08-06T18:16:23+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f019fd63300073447",
+      "financial_sha256": "394f47d22bf1c26b56536a6bc874aec8935b64b398f6280dde7985751ec57ede",
+      "pdf_sha256": "af82799536b6c974c62c6b8e9942686686764d0d493f05bad9862fdebdf262fb"
+    },
+    {
+      "ticker": "EREGL",
+      "name": "EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240e95dc90140ede4c12a0133&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1686049",
+          "changed": null,
+          "published_at": "2026-10-22T19:01:11+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca0b8418601a15ed7ccaa197d",
+      "financial_sha256": "47ab51be667f1001a2a03dd2bc29f6e47317862341482cf6c9b4958acf87adb4",
+      "pdf_sha256": "84e419d6a90f9b9703b3e50fa4abc20a31029f37381efa334fd01cdc10b230f2"
+    },
+    {
+      "ticker": "FROTO",
+      "name": "FORD OTOMOTİV SANAYİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed71014106890fae0138&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1555145",
+          "changed": null,
+          "published_at": "2026-02-10T01:09:06+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9b827481019c4466ab8662b2",
+      "financial_sha256": "ac3878594b32af1edebc8aa3a3e5775be404a28e46cbf2d8e08d279aa9963233",
+      "pdf_sha256": "737d4e8503bb08cdc88597fdf6e09f2ecceecf17505afd5993ce6bb9995dc084"
+    },
+    {
+      "ticker": "FROTO",
+      "name": "FORD OTOMOTİV SANAYİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed71014106890fae0138&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1601422",
+          "changed": null,
+          "published_at": "2026-05-05T19:26:50+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019df84ab6410041",
+      "financial_sha256": "543faf9687ff0d597715bc3b505af0b1a1706c74893958fd02d3251d3d9ef94b",
+      "pdf_sha256": "c097a43b4879ca84a58be27ddf5b950bd49eaacbb9701d02f07e8406ea42f0b4"
+    },
+    {
+      "ticker": "FROTO",
+      "name": "FORD OTOMOTİV SANAYİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed71014106890fae0138&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1643217",
+          "changed": null,
+          "published_at": "2026-08-04T21:38:09+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddc019fcde598a27454",
+      "financial_sha256": "8574ddf24e59b0196888b1a464f5b4ea1eeeeffb2fd985d071b5f0cde5ce261c",
+      "pdf_sha256": "24fb1be8350f91bf05082ddb8a67808066c4b5ece77dc514ff33f00f663a52cd"
+    },
+    {
+      "ticker": "FROTO",
+      "name": "FORD OTOMOTİV SANAYİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed71014106890fae0138&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1693370",
+          "changed": null,
+          "published_at": "2026-11-05T18:34:19+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1ac5532d30f46",
+      "financial_sha256": "8da0755d06645a92c4b22c3f99762c745f911d78ebec4dea8fdd308c68b8c6d8",
+      "pdf_sha256": "8e5077dd3b590f94a37efea3102b541df4e005b583f801289a99410ded41b16f"
+    },
+    {
+      "ticker": "GUBRF",
+      "name": "GÜBRE FABRİKALARI T.A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4a01417989f3760a4d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1590412",
+          "changed": null,
+          "published_at": "2026-04-09T21:15:36+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d4a0485019d735fb61f2cd2",
+      "financial_sha256": "261d9facb4965cd1b09771de3e3333986ef76f0fa18dcee1ec39614727c2a5a6",
+      "pdf_sha256": "8249beab5bb86c65eb961bb173d8052389940568145630b0ea7b74dd4b519717"
+    },
+    {
+      "ticker": "GUBRF",
+      "name": "GÜBRE FABRİKALARI T.A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4a01417989f3760a4d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1616408",
+          "changed": null,
+          "published_at": "2026-06-11T18:17:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9e9b8f9d019eb6ec132e1e7d",
+      "financial_sha256": "410b220ec8c51404d15eef0d62f04b2d8d0e65defe76ff8d25755aa31bacf915",
+      "pdf_sha256": "cf6a1d5a135f0e883a6fb7958b21a63ed1110fc4f7e3501a7c17afc859354748"
+    },
+    {
+      "ticker": "GUBRF",
+      "name": "GÜBRE FABRİKALARI T.A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4a01417989f3760a4d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1663224",
+          "changed": null,
+          "published_at": "2026-09-15T19:55:08+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da09bf08d01a0a5d6ff0f63ea",
+      "financial_sha256": "3c634f7e9b4c4e34c03fa830caa3a8e3c2b46521352a5fe03def6f918f65d67b",
+      "pdf_sha256": "3290f91e0db6e8fdfcd5fb0d81944810d96a95dd638a4346bbcf57fca3389199"
+    },
+    {
+      "ticker": "GUBRF",
+      "name": "GÜBRE FABRİKALARI T.A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241733d4a01417989f3760a4d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695443",
+          "changed": null,
+          "published_at": "2026-11-09T18:23:00+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5d01a1c0d659151122",
+      "financial_sha256": "e37feac62dce4570e39280e2a5776e0780d53a1163e410f29366b16e775701b4",
+      "pdf_sha256": "863221568d8cee08ef133219b621f8bfed2dd2f66dd0f5d406f495d4e7db254a"
+    },
+    {
+      "ticker": "GLRMK",
+      "name": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1416e696301416f392897603f&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566629",
+          "changed": null,
+          "published_at": "2026-03-05T18:47:03+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f416019cbe7bdfca523b",
+      "financial_sha256": "53cfd08b3800eff9b124c83ff76c5024b62d2a7c19bd20b5ae6cc0f3e8e9e802",
+      "pdf_sha256": "227ca1b4ac6a6a371b9584069f759d8361eed2174900570d83ed449559512991"
+    },
+    {
+      "ticker": "GLRMK",
+      "name": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1416e696301416f392897603f&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605251",
+          "changed": null,
+          "published_at": "2026-05-11T18:34:12+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e176e022342cf",
+      "financial_sha256": "e3f5a556560a86a2e62f07a16c5ef1114dda3b3a258197f71506348d276f4e56",
+      "pdf_sha256": "e8e5738484f5dda00e5b3e41fa4d6d538e7b91664bb18a452e3ac0d19df5654f"
+    },
+    {
+      "ticker": "GLRMK",
+      "name": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1416e696301416f392897603f&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1652165",
+          "changed": null,
+          "published_at": "2026-08-18T18:14:10+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc4001a01563cd3e5ba8",
+      "financial_sha256": "abfc82c4b51614627fdad97f0c799f9417d79048daa0a30f50ac230a99ef486b",
+      "pdf_sha256": "a641249839aa6a7ad16056d256efd0e248e197bec87a723da2cf16424ec19376"
+    },
+    {
+      "ticker": "GLRMK",
+      "name": "GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1416e696301416f392897603f&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695565",
+          "changed": null,
+          "published_at": "2026-11-09T18:38:00+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1c0f4a06d28ad",
+      "financial_sha256": "2a123c3217c5c2473a66c188836c587385835e5fdabb3a50d379590c475e4385",
+      "pdf_sha256": "b129038ebf1ea72eb2c0d8770ee776db7876059d4ae6320be5d872a695008a4a"
+    },
+    {
+      "ticker": "SAHOL",
+      "name": "HACI ÖMER SABANCI HOLDİNG A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee37a90140ee50087e000b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566011",
+          "changed": null,
+          "published_at": "2026-03-04T19:24:55+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019cb94b3e486b68",
+      "financial_sha256": "32426a6627a8f488b40f33ad1330aa9c7f09a5fcfd95a0db01e7b7833f1b2fe9",
+      "pdf_sha256": "c837951206195db5873c8ef2560d53bc719897901a80730109b6739119a3a781"
+    },
+    {
+      "ticker": "SAHOL",
+      "name": "HACI ÖMER SABANCI HOLDİNG A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee37a90140ee50087e000b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1602061",
+          "changed": null,
+          "published_at": "2026-05-06T18:31:55+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c8019dfdbf8f0e1ca0",
+      "financial_sha256": "d2cf40826b3a48c96b4a733cdafbdc5cf8847dd9aff400e964af8c7719a943ee",
+      "pdf_sha256": "201492a5914b84a3cd0218c4e3e6c2f13cf16a94eda21e42a1db25f4345c204c"
+    },
+    {
+      "ticker": "SAHOL",
+      "name": "HACI ÖMER SABANCI HOLDİNG A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee37a90140ee50087e000b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1648755",
+          "changed": null,
+          "published_at": "2026-08-12T18:16:23+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc40019ff65460994ceb",
+      "financial_sha256": "9b31df4650dd9679acad28b1e4d2fb032eb41d54e81b2233d05f6ec456396bfd",
+      "pdf_sha256": "f7bcaf497dbbb7f9c3be34d274ec8ef44ac6dd7ff90c520a7ea9282252d04db4"
+    },
+    {
+      "ticker": "SAHOL",
+      "name": "HACI ÖMER SABANCI HOLDİNG A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee37a90140ee50087e000b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1692755",
+          "changed": null,
+          "published_at": "2026-11-04T19:21:05+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a73c4c77026f",
+      "financial_sha256": "60eb0dd86785f5ca2b96e18ed646d3a6878dc22e33e0099b7ed6fce427f7e8fd",
+      "pdf_sha256": "f76666cb9886331d333b1588794715a5c713d384bf1ca5b005da6fbb90afb61f"
+    },
+    {
+      "ticker": "HEKTS",
+      "name": "HEKTAŞ TİCARET T.A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee5d194a0055&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1567816",
+          "changed": null,
+          "published_at": "2026-03-06T22:00:13+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f589019cc407b86c208e",
+      "financial_sha256": "e99159c58fcf1afa9314b2ebc7dd237195b8691633b965ce7eae7f391694c227",
+      "pdf_sha256": "43930e39bf3d1aa3fdf803ce9fcb5841b9812c12165340085e494743c533b111"
+    },
+    {
+      "ticker": "HEKTS",
+      "name": "HEKTAŞ TİCARET T.A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee5d194a0055&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1601440",
+          "changed": null,
+          "published_at": "2026-05-05T20:00:13+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019df8d000e26396",
+      "financial_sha256": "2ac785ed3e70ec468fabbe3fc997f39ad21aaead4c2fdb1e220e981d375ece8b",
+      "pdf_sha256": "e2d923544d2565d7a786cb784f4082cc4a3a9d05d6893383501eca8644a0930e"
+    },
+    {
+      "ticker": "HEKTS",
+      "name": "HEKTAŞ TİCARET T.A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee5d194a0055&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1650688",
+          "changed": null,
+          "published_at": "2026-08-14T20:06:34+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd01a0011cd1934c98",
+      "financial_sha256": "e6b3efd36da991820f5fa98e73a7b0f2e72b6ea00f51b41194217986b7ef89c1",
+      "pdf_sha256": "258ce4822118470a80744b7e07e43afbd68e32adbec1ced3501c34d1fa12180e"
+    },
+    {
+      "ticker": "HEKTS",
+      "name": "HEKTAŞ TİCARET T.A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140ee35c00140ee5d194a0055&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1694456",
+          "changed": null,
+          "published_at": "2026-11-06T21:10:30+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1b10e84646f86",
+      "financial_sha256": "cc693aee0e058648f413a632ae1c0a2636bb5b6d665e724d05d451c16e3e7475",
+      "pdf_sha256": "c1c58f02bbaecd6a0dabc99d462faf4c1c0374a13830d205e2545b343e7c4d06"
+    },
+    {
+      "ticker": "KRDMD",
+      "name": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ace3ada0707&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1569931",
+          "changed": null,
+          "published_at": "2026-03-10T18:56:52+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9cc9d175019cd84884223a2e",
+      "financial_sha256": "6a969149f3fb5d3459bb2b110dec7e706956cc693576b6a2e6d4872c797a76e4",
+      "pdf_sha256": "60a405fe1cb43a532ec4d073754e988875fff2658513aa13af00bac1d16a1eaa"
+    },
+    {
+      "ticker": "KRDMD",
+      "name": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ace3ada0707&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1603696",
+          "changed": null,
+          "published_at": "2026-05-08T18:51:38+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e083a043957be",
+      "financial_sha256": "62bd7b10b516ca53dfc61ff4a167419f57f0db0ad4df6a5f13eebbf8c7e33a63",
+      "pdf_sha256": "c4a7c8564475f2617a9a4f3c5b3826e87b20cf2ecc7f8de57eec63611cd032a4"
+    },
+    {
+      "ticker": "KRDMD",
+      "name": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ace3ada0707&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1650387",
+          "changed": null,
+          "published_at": "2026-08-14T18:12:26+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddc01a0005765f02180",
+      "financial_sha256": "a77ab843ea863e3ad39113ec18a8261304e2d43f62224059346d9288355c2a7d",
+      "pdf_sha256": "9db9ffd11f4bcdfa0001e4ffad19f5ee559ec175a551c9072f32d0cd3a0360fc"
+    },
+    {
+      "ticker": "KRDMD",
+      "name": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201412ace3ada0707&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1692694",
+          "changed": null,
+          "published_at": "2026-11-04T18:40:38+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1a7246fd875ae",
+      "financial_sha256": "dbc564e912b5bead7c9b0d21c458c2bb4c105a143136c0adae02babad60e70d7",
+      "pdf_sha256": "672e789514e057f3e22051be9a08f02e6cf67e88d6efa91164a0078ebb9806eb"
+    },
+    {
+      "ticker": "KCHOL",
+      "name": "KOÇ HOLDİNG A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f2f4d6c70039&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1555903",
+          "changed": null,
+          "published_at": "2026-02-11T18:15:43+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c4c12ca019c4d2886e80e0e",
+      "financial_sha256": "321765f90d5cf4e074cadff70d33fda58552b63d325b8b679d38b11a98113a10",
+      "pdf_sha256": "5c1795ac5213ec998f42c203f2f449ef1281abb91a5d4342b05881e2fa6cdcef"
+    },
+    {
+      "ticker": "KCHOL",
+      "name": "KOÇ HOLDİNG A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f2f4d6c70039&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1603568",
+          "changed": null,
+          "published_at": "2026-05-08T18:16:03+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c8019e07e954be3964",
+      "financial_sha256": "bc530ff99bbee100b2ae443203561a01d7521b57eb951ddccd0bc9685e0fa907",
+      "pdf_sha256": "cc6263fe0e628d52c90f4fcd51281a1c78ada7dbac8adaafc2ad09dde79ee185"
+    },
+    {
+      "ticker": "KCHOL",
+      "name": "KOÇ HOLDİNG A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f2f4d6c70039&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1643802",
+          "changed": null,
+          "published_at": "2026-08-05T18:15:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f019fd233608a78d5",
+      "financial_sha256": "283bf90e61de17924c06b4c230f06c62d4ad1b3096cfc8f0c8c923e1562c3376",
+      "pdf_sha256": "579f77a2a4b7ad2f0deb216ea4741dcaf9167d37487948b47d2baffbb936a38a"
+    },
+    {
+      "ticker": "KCHOL",
+      "name": "KOÇ HOLDİNG A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f2f4d6c70039&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695371",
+          "changed": null,
+          "published_at": "2026-11-09T18:16:42+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1c06772a73e3a",
+      "financial_sha256": "fe2467a741470031a606778541c12ad1b88ab331d2dc343c2e3850ae31db608e",
+      "pdf_sha256": "2525a10ada779dfa6a257281439e6e9a93427722909b2763f3820cb84fadc246"
+    },
+    {
+      "ticker": "MAVI",
+      "name": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2026-01-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141733b5101417ea9aae11fec&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1573605",
+          "changed": null,
+          "published_at": "2026-03-17T18:17:43+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9cc9d32b019cfbc8d94632fa",
+      "financial_sha256": "9cfc4434a3f66f3807926c78f4eeb4074947af34a88bb0de5dc86d24e60dc915",
+      "pdf_sha256": "3a4af519807164523b779dbd1817b81713cdfa291e35e90aeb2790057a6abe3f"
+    },
+    {
+      "ticker": "MAVI",
+      "name": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-04-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141733b5101417ea9aae11fec&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1615539",
+          "changed": null,
+          "published_at": "2026-06-09T18:18:07+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9e9b8f9f019eac50bd094a53",
+      "financial_sha256": "9c9c095941f6a407e5e92123f0676eb75380547636f1d437d27b20a6616ee58e",
+      "pdf_sha256": "4b883cb62dbb6d2db657b5617c60ac1d024c0a24eadf9758e455889af2c3bc0a"
+    },
+    {
+      "ticker": "MAVI",
+      "name": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-07-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141733b5101417ea9aae11fec&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1664197",
+          "changed": null,
+          "published_at": "2026-09-16T18:12:22+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca09bee8f01a0aa3314a07958",
+      "financial_sha256": "0488d94cab48be58517863af3c4ed92c9668bde6e4374bd33fa7cd994ea6d0aa",
+      "pdf_sha256": "9bf3d27bfbc8476651122f522532584753a3e448af88d29c7f8a446c0b0d70c3"
+    },
+    {
+      "ticker": "MAVI",
+      "name": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-10-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141733b5101417ea9aae11fec&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1709499",
+          "changed": null,
+          "published_at": "2026-12-09T18:12:54+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca1fcb99401a25b466a9d2f23",
+      "financial_sha256": "f0eb90d40e13c5164382d074361171f0a033981fc02c6d5fa2ede8dbc984d587",
+      "pdf_sha256": "2a73110c1a191fe1c52c44cadbd6e906f2096a57646f396370c0b3e0e61dc0ab"
+    },
+    {
+      "ticker": "MGROS",
+      "name": "MİGROS TİCARET A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141462df2014150162e1c3424&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566129",
+          "changed": null,
+          "published_at": "2026-03-05T00:40:41+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019cbab338dc111e",
+      "financial_sha256": "ce942b78a0689fe85ce05aed71138461433acc3e5a23a7bc998a23e08c1dd562",
+      "pdf_sha256": "ba2566ca9003a3c7305c7ef6cfe10ac99ef970bda12f0dd1e0a6593f8488b5e5"
+    },
+    {
+      "ticker": "MGROS",
+      "name": "MİGROS TİCARET A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141462df2014150162e1c3424&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1601478",
+          "changed": null,
+          "published_at": "2026-05-05T21:57:40+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019df92e28f165d4",
+      "financial_sha256": "a4aa5d73949d465b536d7d3a88e6e3e6cf593a1a36d7a7ef3191ef8e2f56d5e5",
+      "pdf_sha256": "5fa644a3033306df04361d8fa272be2f8bc7ed6ac0344ce8263491aa6c09809e"
+    },
+    {
+      "ticker": "MGROS",
+      "name": "MİGROS TİCARET A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141462df2014150162e1c3424&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1648240",
+          "changed": null,
+          "published_at": "2026-08-11T21:43:53+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f019ff1dd24a2749d",
+      "financial_sha256": "d28da0c13fdd16adb9487c2fb9286194fabdda7409b737f827009eac2223ef97",
+      "pdf_sha256": "0d349d5ce635b76d60009d32c0da35dd8b25a86eb6e4a25934e43eaea1637ea8"
+    },
+    {
+      "ticker": "MGROS",
+      "name": "MİGROS TİCARET A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a141462df2014150162e1c3424&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1693491",
+          "changed": null,
+          "published_at": "2026-11-05T21:31:20+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1ac33a1e02b1b",
+      "financial_sha256": "749182fb41ed7f4eb1d097740dcda9fd927bfe731851a3ef9b94a036557b0179",
+      "pdf_sha256": "25632afd02947a5b40e2ddb750548ec8c1f7c8b5034ba0abab322922ee1c2a7b"
+    },
+    {
+      "ticker": "OYAKC",
+      "name": "OYAK ÇİMENTO FABRİKALARI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f32377aa016c&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1563017",
+          "changed": null,
+          "published_at": "2026-02-27T19:19:11+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019c9fbb16a77740",
+      "financial_sha256": "9597b920662e48233808fe3472b31878b6b81ad8fa6cebefdf3edcbacbee8062",
+      "pdf_sha256": "8cbdf05ae6b5b92690f4e80f40c208fd46908bbfb88b8f504b941af20e8710af"
+    },
+    {
+      "ticker": "OYAKC",
+      "name": "OYAK ÇİMENTO FABRİKALARI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f32377aa016c&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1602799",
+          "changed": null,
+          "published_at": "2026-05-07T19:19:23+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e02fe03870536",
+      "financial_sha256": "cedd5bcdf92417d49976739e879e1068d59e6d0cb0f40248f8790c63e12494f7",
+      "pdf_sha256": "66c94b8a3820d4c37a70ab84fa0d279844d1e2592bf9b53493e08b818c4c00cf"
+    },
+    {
+      "ticker": "OYAKC",
+      "name": "OYAK ÇİMENTO FABRİKALARI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f32377aa016c&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1644700",
+          "changed": null,
+          "published_at": "2026-08-06T19:19:08+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc40019fd7bb543a1ca8",
+      "financial_sha256": "deee9cadb73a65fdd8217630a5cc7bb4eedf9bd96d57741932b1477b55a36056",
+      "pdf_sha256": "999057c55779247487b85ff62edb21bbe6641c393fba925542a78454e571546d"
+    },
+    {
+      "ticker": "OYAKC",
+      "name": "OYAK ÇİMENTO FABRİKALARI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f32377aa016c&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1692749",
+          "changed": null,
+          "published_at": "2026-11-04T19:19:11+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1a6c9600a3de3",
+      "financial_sha256": "51ec0ceb14b9702e7cf906b80ddfdd432e74377b089d3727b70c5899c853f8a7",
+      "pdf_sha256": "13954de644a4a419ede1216f953d6d4820e1de4e44243e5c981dd326b74348ea"
+    },
+    {
+      "ticker": "PGSUS",
+      "name": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a78014232e751bc22a4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566087",
+          "changed": null,
+          "published_at": "2026-03-04T21:07:23+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019cb9f95dc16988",
+      "financial_sha256": "70d161df36f96ee79cd6f2f3d8e9b659c05774c9434abd0b5c2128672f277bd7",
+      "pdf_sha256": "cd2568fa0c8da1fa1a53fd9f2c2d008dd1fd70c40d75adf71299c4ced69eea96"
+    },
+    {
+      "ticker": "PGSUS",
+      "name": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a78014232e751bc22a4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605480",
+          "changed": null,
+          "published_at": "2026-05-11T19:26:26+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e17cc353b6f18",
+      "financial_sha256": "1cf5f065af6705b9f40d65abc2b28ce442e4bca36d1a2f7b33333180581e45df",
+      "pdf_sha256": "8ef36057f97125b28d2eac8f9cf7ebe17fdc3b95ce171d46fd56930b1607e508"
+    },
+    {
+      "ticker": "PGSUS",
+      "name": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a78014232e751bc22a4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1648790",
+          "changed": null,
+          "published_at": "2026-08-12T18:33:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019ff6357f2e7411",
+      "financial_sha256": "0f9337f2d6e097be6c17e9de678af85765cd385b63a3f6d6bddc6b592f968cef",
+      "pdf_sha256": "e99593ba4e312da8b5ef349baf797de8cc7f2b9a5523ab51eb6e10f9cea8af34"
+    },
+    {
+      "ticker": "PGSUS",
+      "name": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a78014232e751bc22a4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695827",
+          "changed": null,
+          "published_at": "2026-11-09T19:35:21+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1c0f6657478ff",
+      "financial_sha256": "d305925e0eb214613f78b95be81f644a0f71ef0a9785cc178f9e607b547d6880",
+      "pdf_sha256": "ad7e473c62df16aedef7bccc1254b8f3c8f5dabb43a10e87c7f5f426b2c7d30e"
+    },
+    {
+      "ticker": "PETKM",
+      "name": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef470141165c566a03e4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566143",
+          "changed": null,
+          "published_at": "2026-03-05T08:10:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f588019cbc1dc50a2501",
+      "financial_sha256": "83f18cecbbd47e97e5d6269fe4eb8781324f5713a3deacbb92849e112e0e18d5",
+      "pdf_sha256": "29235ebd41e5cf802ecff57b9cfc98592e32064fec85e346dd987e7d84e66cb6"
+    },
+    {
+      "ticker": "PETKM",
+      "name": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef470141165c566a03e4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1602152",
+          "changed": null,
+          "published_at": "2026-05-07T07:25:40+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e00a7a238491c",
+      "financial_sha256": "a03b7b7fcf0e7d0da5d972cddfa3348a0868dcea6e1576ce5418f1b6e9932a52",
+      "pdf_sha256": "568349970de5b6dea8be0e09105d872b576ecbe76aa57141b0cc1656f85406ba"
+    },
+    {
+      "ticker": "PETKM",
+      "name": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef470141165c566a03e4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1644016",
+          "changed": null,
+          "published_at": "2026-08-06T07:03:14+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc40019fd4d7ab67528b",
+      "financial_sha256": "6360fd5897a6d976dc812a2a8ffd574d1db5b1322ef2361cc4b1902ec9a2facf",
+      "pdf_sha256": "4a728e95ff3a460948e21ecf49746be3b4361db7ab7e9551f4696c530631ae40"
+    },
+    {
+      "ticker": "PETKM",
+      "name": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef470141165c566a03e4&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1692858",
+          "changed": null,
+          "published_at": "2026-11-05T07:21:47+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1a9e812777f8d",
+      "financial_sha256": "6b7509812109364156061bb7dfdad8037e00bfae09031c4eb4fe70ff58e290e3",
+      "pdf_sha256": "76830b7d94db9beb4bdfda5ec5848ff425ab7961fbb773ecc5703682c077c8fa"
+    },
+    {
+      "ticker": "SASA",
+      "name": "SASA POLYESTER SANAYİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f20abd9500cc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1569272",
+          "changed": null,
+          "published_at": "2026-03-10T07:30:12+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9cc9d32c019cd2e5f3625920",
+      "financial_sha256": "dc1434f89e01869397b06c80b39212ec9f398c851d670779b313d5ee625f689b",
+      "pdf_sha256": "9955da7ceee83e324925d3208f80f0ac1516469d7ad46eecf0dd49dc160f9813"
+    },
+    {
+      "ticker": "SASA",
+      "name": "SASA POLYESTER SANAYİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f20abd9500cc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1600195",
+          "changed": null,
+          "published_at": "2026-05-04T07:40:09+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019def3533a7170f",
+      "financial_sha256": "7a65631096381dc0adbff1c89812fa1dcb678501e2a9f82d3d5a844d37e9572b",
+      "pdf_sha256": "b106e5a0200a8f76c8fca530047b171ab89da845b1527e6212f5434b4104a71c"
+    },
+    {
+      "ticker": "SASA",
+      "name": "SASA POLYESTER SANAYİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f20abd9500cc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1645964",
+          "changed": null,
+          "published_at": "2026-08-10T07:34:55+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019fe1a712a70f31",
+      "financial_sha256": "67cc2ccd1b1fda30c809ec96eecca7a9566ad39b5f91dc0c30830352a2e9df9d",
+      "pdf_sha256": "f15c09db6670382b4c73ea66b23a0714061c48ff1c123e5273e639613cd808c2"
+    },
+    {
+      "ticker": "SASA",
+      "name": "SASA POLYESTER SANAYİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240ee866c0140f20abd9500cc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1693506",
+          "changed": null,
+          "published_at": "2026-11-06T07:33:28+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1ac1759ad0199",
+      "financial_sha256": "a573daf2ef3aaddd200d8a408dd2374186e4bb9c23c934d5ad7a28d8e09d9957",
+      "pdf_sha256": "4eaf13f1a1d71f6dfc7b374cc3ad982e1f49cad1cac99b104508e5c382177ddd"
+    },
+    {
+      "ticker": "TAVHL",
+      "name": "TAV HAVALİMANLARI HOLDİNG A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f31195ef010e&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1558025",
+          "changed": null,
+          "published_at": "2026-02-18T00:05:00+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c4c12c4019c6d62f51e1cda",
+      "financial_sha256": "df6cc3fb36936228dc30b789e1dd62ccc102db46788218f1093e915470fb9652",
+      "pdf_sha256": "9b6adbfa49e11c16285631591103ba669e1f6539a5b4f4e44c5795d944889482"
+    },
+    {
+      "ticker": "TAVHL",
+      "name": "TAV HAVALİMANLARI HOLDİNG A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f31195ef010e&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1597739",
+          "changed": null,
+          "published_at": "2026-04-27T18:21:16+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d3019dcf7ff0e552e5",
+      "financial_sha256": "b9db3da05839e2ebcb2858a49d361ee515253f2e293ff39377487dfc928b154a",
+      "pdf_sha256": "16f6ddfa114e49addad24099b86b165f1e6c634a464f833f5c4da4c1c5dffda2"
+    },
+    {
+      "ticker": "TAVHL",
+      "name": "TAV HAVALİMANLARI HOLDİNG A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f31195ef010e&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1637970",
+          "changed": null,
+          "published_at": "2026-07-28T19:04:54+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f019fa974f58a2541",
+      "financial_sha256": "05d84c06450ae206ba0ecd9745a73c6b53550da8eb248f5a98798d885d90243e",
+      "pdf_sha256": "0bcb70fb479ee0218b318361557d4b0aff303be6cfc497fd808dcc20240c49c7"
+    },
+    {
+      "ticker": "TAVHL",
+      "name": "TAV HAVALİMANLARI HOLDİNG A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f31195ef010e&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1685312",
+          "changed": null,
+          "published_at": "2026-10-21T18:15:36+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da0b8438601a15e8d0d894645",
+      "financial_sha256": "cefeb859d4ad8bde682045495f39b2c1015ed6c910e94dcea3492d295c9314f6",
+      "pdf_sha256": "cadc2a69831b9973d620174467bc218cdaa6e17f434acaa24a4e7e5f20cd3094"
+    },
+    {
+      "ticker": "TOASO",
+      "name": "TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f328bed700a5&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1555140",
+          "changed": null,
+          "published_at": "2026-02-09T23:32:34+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9b827483019c43fd2470706d",
+      "financial_sha256": "2eee425dc42755a3ee745aea6ffcffb0eae515c7d92d49cd52e8480627f4476d",
+      "pdf_sha256": "dd8e8f9925442d5a212c6863501a338cd4c9212daf2494ac4c46838e8fbb1515"
+    },
+    {
+      "ticker": "TOASO",
+      "name": "TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f328bed700a5&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1601474",
+          "changed": null,
+          "published_at": "2026-05-05T21:51:26+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019df9509d8d66f5",
+      "financial_sha256": "a859593286524e79adb79ff94d7e3c8c740b30d7f60aaf45fc5dadf162aeb73a",
+      "pdf_sha256": "1a850cc95636892c74dedfea87b426e691260d81410e3b5f2da5e96b0a238fb1"
+    },
+    {
+      "ticker": "TOASO",
+      "name": "TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f328bed700a5&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1639026",
+          "changed": null,
+          "published_at": "2026-07-29T20:55:04+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f019faec44ff608f0",
+      "financial_sha256": "e73537c2d09105bb78831542125e81eac43fa2a134254b4410881c4a8445d844",
+      "pdf_sha256": "4acd3636a5908d02ad966db14ee00bc34fa61d0b5655d3f323137d0124e52f8f"
+    },
+    {
+      "ticker": "TOASO",
+      "name": "TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f328bed700a5&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1693478",
+          "changed": null,
+          "published_at": "2026-11-05T20:37:04+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1aca00f412ea7",
+      "financial_sha256": "7aff961b0aaa192e670fe675fc64ebaacdf4deaca38f1e06f9fa16802c72e56c",
+      "pdf_sha256": "6eb08386802bd2e5de50e9134cc8d3bbc16e28be726a9d0f03c029c5a6719776"
+    },
+    {
+      "ticker": "TRMET",
+      "name": "TR ANADOLU METAL MADENCİLİK İŞLETMELERİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd921d307a6d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1569104",
+          "changed": null,
+          "published_at": "2026-03-09T20:51:51+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9cc9d177019cd39ac75373cf",
+      "financial_sha256": "df1101f6e506c7257f16e799c7acdc33a39f4588f046b17287e4347f1fb5281b",
+      "pdf_sha256": "5344b291168672ec347258cfdd802ab9271225498737d47db77e27fa977b5eb7"
+    },
+    {
+      "ticker": "TRMET",
+      "name": "TR ANADOLU METAL MADENCİLİK İŞLETMELERİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd921d307a6d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1610054",
+          "changed": null,
+          "published_at": "2026-05-21T18:19:00+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9e276fa9019e492172552b61",
+      "financial_sha256": "bb5781623e27e3a3032b142f917f465cb8ecf336f85dc8ba290caa5199c1b3f7",
+      "pdf_sha256": "6f3d6a1c2eea2ed59ed32e2a3def1678f4aed2e530b1b2010479c10305b0f9de"
+    },
+    {
+      "ticker": "TRMET",
+      "name": "TR ANADOLU METAL MADENCİLİK İŞLETMELERİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd921d307a6d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1653076",
+          "changed": null,
+          "published_at": "2026-08-19T19:36:12+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd01a01ac6132d75c7",
+      "financial_sha256": "d30b375b9afddf2aa73e6d9f805b7015f4ed1f6116de4ce65412294bbc8e1106",
+      "pdf_sha256": "4270dce33c995ee7bf25a70d5a554c232921e3831a5030a1f7a93f1d22de5f05"
+    },
+    {
+      "ticker": "TRMET",
+      "name": "TR ANADOLU METAL MADENCİLİK İŞLETMELERİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd921d307a6d&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695974",
+          "changed": null,
+          "published_at": "2026-11-09T21:08:40+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1c09d551f516b",
+      "financial_sha256": "213a4f07ce66f0394b170c2be92507b40d4576a7bcd7a2a17d4a2f174a53cc58",
+      "pdf_sha256": "f32e116c9b56fd55f57029eadd4cf2fd6ae6ed48b36eb0a2a21199459c38ac3c"
+    },
+    {
+      "ticker": "TCELL",
+      "name": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1486ec80a0148c55510d71d31&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1566628",
+          "changed": null,
+          "published_at": "2026-03-05T18:47:00+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f416019cbe4916084b90",
+      "financial_sha256": "c45aa296dc17ae7f09a6f9f8b8f3467e1f287c586ef3b97b585eb4251090a431",
+      "pdf_sha256": "ba6703428c419c1830bd2e0551e487d577117255f356afc858f970f2b6bcdbcc"
+    },
+    {
+      "ticker": "TCELL",
+      "name": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1486ec80a0148c55510d71d31&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605247",
+          "changed": null,
+          "published_at": "2026-05-11T18:33:58+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019e176f357062fc",
+      "financial_sha256": "b1955fcaf1fb4950d3b6c0b26b9400fcefaa274c7bc325be2fa2efca9271224c",
+      "pdf_sha256": "4e83bd878e3b9ac895bbc3d2f0458b0c10047ad932da968ea7d3aaed51b2dd7c"
+    },
+    {
+      "ticker": "TCELL",
+      "name": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1486ec80a0148c55510d71d31&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1649492",
+          "changed": null,
+          "published_at": "2026-08-13T18:44:51+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019ffb9f3d48186e",
+      "financial_sha256": "626a133cb82a7295c8ffd34d81a292e5fbb118da0712fbbd3da30e17b7d97ebf",
+      "pdf_sha256": "ff4b81cb6b3ad6aabbba2776b51d33b7a0aa37147c8b9fc676398e3577df741e"
+    },
+    {
+      "ticker": "TCELL",
+      "name": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1486ec80a0148c55510d71d31&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695603",
+          "changed": null,
+          "published_at": "2026-11-09T18:41:11+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5d01a1c0ccfc4a0f01",
+      "financial_sha256": "40c4a6c0407823300b6f60e716109bd1f6fb7a644c5aec55e0626596b41ff2d0",
+      "pdf_sha256": "31afd73e750b941f6dec83f92bd2d820918bc87faae6320ddb79b9c60890ac1d"
+    },
+    {
+      "ticker": "TUPRS",
+      "name": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37f139c01bc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1554106",
+          "changed": null,
+          "published_at": "2026-02-06T18:34:29+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9b827481019c338dd669017d",
+      "financial_sha256": "e4f444f69712ccdfb0a78cbf8b68055e91cf181d19c24d1190a38cba39c24f83",
+      "pdf_sha256": "7a72465639ae650289467e6fdccc4e9c554b3ccd8fd20447d2a6a17f77bc102c"
+    },
+    {
+      "ticker": "TUPRS",
+      "name": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37f139c01bc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1602029",
+          "changed": null,
+          "published_at": "2026-05-06T18:18:37+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019dfd7a9c331057",
+      "financial_sha256": "118b5d59fa380e1e22ceb22bb15859ce17514c5162f70944de215250be09c2fd",
+      "pdf_sha256": "68f65a22b251fb182533d5a31068778a9c6e689e7a38df8c1944476bf9c4d93a"
+    },
+    {
+      "ticker": "TUPRS",
+      "name": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37f139c01bc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1643116",
+          "changed": null,
+          "published_at": "2026-08-04T18:24:32+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019fccda450b236b",
+      "financial_sha256": "6f614551a38d64c5cfde0d186b53864df06320387a2ddc6b9c0d57551f681e68",
+      "pdf_sha256": "37f9c0af271305c285da1aa8f785452c90a20644a63423ba2d527c848db77f89"
+    },
+    {
+      "ticker": "TUPRS",
+      "name": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37f139c01bc&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1694197",
+          "changed": null,
+          "published_at": "2026-11-06T18:18:33+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1b16313a9040b",
+      "financial_sha256": "64877221ec6d358ea3b27bbb3df1d4402e075231996830b9932afe6b4dac81c5",
+      "pdf_sha256": "fe1564cc7139274ec05f2cf39cb63f653cb4ef88a2fada33d6361d7a599825f9"
+    },
+    {
+      "ticker": "TRALT",
+      "name": "TÜRK ALTIN İŞLETMELERİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd91d3687a69&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1562969",
+          "changed": null,
+          "published_at": "2026-02-27T18:48:32+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f588019c9fa52e486f36",
+      "financial_sha256": "b0153a3a5d9728c5efe50ca58dde15872b9ce88d2ae3f6e9e79548a178719105",
+      "pdf_sha256": "0a85b8a8b36436d99702ffbcabeadb7cb70fb61c99cdca31246798d0179fe741"
+    },
+    {
+      "ticker": "TRALT",
+      "name": "TÜRK ALTIN İŞLETMELERİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd91d3687a69&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1607454",
+          "changed": null,
+          "published_at": "2026-05-14T18:11:05+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e2549632c754f",
+      "financial_sha256": "3780e1c8f3f1069d72cc51691e33d08c6abbf3ab9167a2c3038436d81bfc8b10",
+      "pdf_sha256": "f6bcccb481d1a5b9c6d62e194bceab04a5cffd7d8980daa7e6007d070f052167"
+    },
+    {
+      "ticker": "TRALT",
+      "name": "TÜRK ALTIN İŞLETMELERİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd91d3687a69&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1647398",
+          "changed": null,
+          "published_at": "2026-08-10T21:42:26+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc3f019fece0f74813d2",
+      "financial_sha256": "56de993e2dadb5b23965f5f51654b972832dae237604589d4bcd4b91cbcc7ebc",
+      "pdf_sha256": "2494432a24572dbbb841e508cac2aa163364b583a46c51ed285beed296311709"
+    },
+    {
+      "ticker": "TRALT",
+      "name": "TÜRK ALTIN İŞLETMELERİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a2422d9a6e0142bd91d3687a69&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1695985",
+          "changed": null,
+          "published_at": "2026-11-09T21:13:22+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1c173a0a6251b",
+      "financial_sha256": "b9969e9a0f297789a68b133b03c9e494034de2a68f039836513cba3966ea8e8b",
+      "pdf_sha256": "5f5777c0c08e4b2382f301d44fd2fef8693643f0d80db4b5df98d63a94301383"
+    },
+    {
+      "ticker": "THYAO",
+      "name": "TÜRK HAVA YOLLARI A.O.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f376bebb01a7&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1565996",
+          "changed": null,
+          "published_at": "2026-03-04T18:55:17+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9c81f417019cb93c188c6a4e",
+      "financial_sha256": "18519d1f4c1a1385a84c39eba65bcd554ebec86f22f17c1125e207baec19c67d",
+      "pdf_sha256": "77316dd8252d0ed3e0cf10be946787c42ab9ff12d9e741c52275f27f0017d49d"
+    },
+    {
+      "ticker": "THYAO",
+      "name": "TÜRK HAVA YOLLARI A.O.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f376bebb01a7&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1598897",
+          "changed": null,
+          "published_at": "2026-04-29T18:20:52+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d2019dd95da3496317",
+      "financial_sha256": "cdd49c8a37e83cd23e3bee8a7a7fb6d0a886975b96a17326fbcaaba3c9812824",
+      "pdf_sha256": "7dfdee666408dba7656782082519f0993364b91a6b0fbafe460e664741fc6811"
+    },
+    {
+      "ticker": "THYAO",
+      "name": "TÜRK HAVA YOLLARI A.O.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f376bebb01a7&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1643238",
+          "changed": null,
+          "published_at": "2026-08-05T08:00:21+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019fcda866075c33",
+      "financial_sha256": "56e49ec895bd12dd7a42f8da3a312fa9b1c1fe85af7ca2d2920d32d46a305fe3",
+      "pdf_sha256": "03d28c05ec4afeef1b1818a4b0fb9cca51b768658925fbb51daaa4b99160f5ab"
+    },
+    {
+      "ticker": "THYAO",
+      "name": "TÜRK HAVA YOLLARI A.O.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f376bebb01a7&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1691983",
+          "changed": null,
+          "published_at": "2026-11-04T08:00:18+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a194df6e3144",
+      "financial_sha256": "bbb332368cbd2d12d1c6b57114f4582cca48a19f6ca58e54fa17049e8908c9b3",
+      "pdf_sha256": "e9ea1e375afa60fde3b6c7a11e343ec9eaf14dd71a8d07fa696a104979791707"
+    },
+    {
+      "ticker": "GARAN",
+      "name": "TÜRKİYE GARANTİ BANKASI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37cb2a601b7&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1552589",
+          "changed": null,
+          "published_at": "2026-02-04T18:10:23+03:00"
+        },
+        {
+          "id": "1552588",
+          "changed": null,
+          "published_at": "2026-02-04T18:10:07+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "GARAN",
+      "name": "TÜRKİYE GARANTİ BANKASI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37cb2a601b7&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1598816",
+          "changed": null,
+          "published_at": "2026-04-29T18:10:25+03:00"
+        },
+        {
+          "id": "1598813",
+          "changed": null,
+          "published_at": "2026-04-29T18:10:07+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "GARAN",
+      "name": "TÜRKİYE GARANTİ BANKASI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37cb2a601b7&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1639061",
+          "changed": null,
+          "published_at": "2026-07-30T08:00:49+03:00"
+        },
+        {
+          "id": "1639060",
+          "changed": null,
+          "published_at": "2026-07-30T08:00:37+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "GARAN",
+      "name": "TÜRKİYE GARANTİ BANKASI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed720140f37cb2a601b7&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1689152",
+          "changed": null,
+          "published_at": "2026-10-28T20:02:21+03:00"
+        },
+        {
+          "id": "1689151",
+          "changed": null,
+          "published_at": "2026-10-28T20:02:08+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "HALKB",
+      "name": "TÜRKİYE HALK BANKASI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=1DE05DAA82C3073AE0530A4A622A2EBD&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1560031",
+          "changed": null,
+          "published_at": "2026-02-20T19:27:10+03:00"
+        },
+        {
+          "id": "1560026",
+          "changed": null,
+          "published_at": "2026-02-20T19:14:08+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "HALKB",
+      "name": "TÜRKİYE HALK BANKASI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=1DE05DAA82C3073AE0530A4A622A2EBD&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1603580",
+          "changed": null,
+          "published_at": "2026-05-08T18:16:56+03:00"
+        },
+        {
+          "id": "1603577",
+          "changed": null,
+          "published_at": "2026-05-08T18:16:40+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "HALKB",
+      "name": "TÜRKİYE HALK BANKASI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=1DE05DAA82C3073AE0530A4A622A2EBD&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1645596",
+          "changed": null,
+          "published_at": "2026-08-07T18:33:14+03:00"
+        },
+        {
+          "id": "1645595",
+          "changed": null,
+          "published_at": "2026-08-07T18:32:51+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "HALKB",
+      "name": "TÜRKİYE HALK BANKASI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=1DE05DAA82C3073AE0530A4A622A2EBD&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1694188",
+          "changed": null,
+          "published_at": "2026-11-06T18:17:14+03:00"
+        },
+        {
+          "id": "1694184",
+          "changed": null,
+          "published_at": "2026-11-06T18:16:57+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "ISCTR",
+      "name": "TÜRKİYE İŞ BANKASI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201411682b0cb05c6&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1553974",
+          "changed": null,
+          "published_at": "2026-02-06T18:12:27+03:00"
+        },
+        {
+          "id": "1553968",
+          "changed": null,
+          "published_at": "2026-02-06T18:10:45+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "ISCTR",
+      "name": "TÜRKİYE İŞ BANKASI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201411682b0cb05c6&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1601308",
+          "changed": null,
+          "published_at": "2026-05-05T18:12:27+03:00"
+        },
+        {
+          "id": "1601304",
+          "changed": null,
+          "published_at": "2026-05-05T18:10:18+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "ISCTR",
+      "name": "TÜRKİYE İŞ BANKASI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201411682b0cb05c6&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1642312",
+          "changed": null,
+          "published_at": "2026-08-03T18:15:18+03:00"
+        },
+        {
+          "id": "1642281",
+          "changed": null,
+          "published_at": "2026-08-03T18:11:40+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "ISCTR",
+      "name": "TÜRKİYE İŞ BANKASI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed7201411682b0cb05c6&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1693299",
+          "changed": null,
+          "published_at": "2026-11-05T18:13:48+03:00"
+        },
+        {
+          "id": "1693280",
+          "changed": null,
+          "published_at": "2026-11-05T18:10:37+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TSKB",
+      "name": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f3831c6300fd&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1552070",
+          "changed": null,
+          "published_at": "2026-02-03T18:22:27+03:00"
+        },
+        {
+          "id": "1552068",
+          "changed": null,
+          "published_at": "2026-02-03T18:21:51+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TSKB",
+      "name": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f3831c6300fd&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1598992",
+          "changed": null,
+          "published_at": "2026-04-29T19:22:09+03:00"
+        },
+        {
+          "id": "1598990",
+          "changed": null,
+          "published_at": "2026-04-29T19:21:16+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TSKB",
+      "name": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f3831c6300fd&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1638974",
+          "changed": null,
+          "published_at": "2026-07-29T19:08:10+03:00"
+        },
+        {
+          "id": "1638972",
+          "changed": null,
+          "published_at": "2026-07-29T19:07:43+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TSKB",
+      "name": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f3831c6300fd&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1688967",
+          "changed": null,
+          "published_at": "2026-10-28T13:16:05+03:00"
+        },
+        {
+          "id": "1688963",
+          "changed": null,
+          "published_at": "2026-10-28T13:15:28+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TURSG",
+      "name": "TÜRKİYE SİGORTA A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee2f466d0159&disclosureClass=FR",
+      "exclusion": "Sigorta",
+      "disclosures": [
+        {
+          "id": "1546393",
+          "changed": null,
+          "published_at": "2026-01-26T07:30:22+03:00"
+        },
+        {
+          "id": "1546392",
+          "changed": null,
+          "published_at": "2026-01-26T07:30:07+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TURSG",
+      "name": "TÜRKİYE SİGORTA A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee2f466d0159&disclosureClass=FR",
+      "exclusion": "Sigorta",
+      "disclosures": [
+        {
+          "id": "1595647",
+          "changed": null,
+          "published_at": "2026-04-20T18:12:36+03:00"
+        },
+        {
+          "id": "1595642",
+          "changed": null,
+          "published_at": "2026-04-20T18:11:54+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TURSG",
+      "name": "TÜRKİYE SİGORTA A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee2f466d0159&disclosureClass=FR",
+      "exclusion": "Sigorta",
+      "disclosures": [
+        {
+          "id": "1635162",
+          "changed": null,
+          "published_at": "2026-07-20T18:41:31+03:00"
+        },
+        {
+          "id": "1635159",
+          "changed": null,
+          "published_at": "2026-07-20T18:40:57+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TURSG",
+      "name": "TÜRKİYE SİGORTA A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140e95be70140ee2f466d0159&disclosureClass=FR",
+      "exclusion": "Sigorta",
+      "disclosures": [
+        {
+          "id": "1692835",
+          "changed": null,
+          "published_at": "2026-11-04T21:42:12+03:00"
+        },
+        {
+          "id": "1692832",
+          "changed": null,
+          "published_at": "2026-11-04T21:41:07+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "SISE",
+      "name": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f385d5690102&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1557053",
+          "changed": null,
+          "published_at": "2026-02-16T18:37:25+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c4c12ca019c6662bec41dce",
+      "financial_sha256": "25a032c574cee7f8f3752132ecb824b38b90cfec447643cfc09fa06bbe4f0caa",
+      "pdf_sha256": "6a2259a666c0ce53ac5cd55d79f3b82422b7d9a5cf1032f3d996368d9757814b"
+    },
+    {
+      "ticker": "SISE",
+      "name": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f385d5690102&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1603726",
+          "changed": null,
+          "published_at": "2026-05-08T19:03:37+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c8019e079121762590",
+      "financial_sha256": "065f2ecc32fde2552be534c60c0e124dce82f5a763fa156366a2afbb270e31dc",
+      "pdf_sha256": "9ac7c0750fabdfd2961ecc054e56d6aa18e04902c7477d0f43614a1fc6aedd2a"
+    },
+    {
+      "ticker": "SISE",
+      "name": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f385d5690102&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1650440",
+          "changed": null,
+          "published_at": "2026-08-14T18:17:04+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddd019fffe9f87420c3",
+      "financial_sha256": "fbcbfd473922465b07c4cbc78cd12729cac656f938e929153846696fd585fe0b",
+      "pdf_sha256": "c7110b19a78f0c0c471396b9d6598827243493a07ed2ade7d3c99716fca682f3"
+    },
+    {
+      "ticker": "SISE",
+      "name": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a140f2ed710140f385d5690102&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1693329",
+          "changed": null,
+          "published_at": "2026-11-05T18:17:59+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1abb2a6f828aa",
+      "financial_sha256": "0254de3faa46cfe0b7085a3d37183677368617b6e0adbc70d1ac24255f62e037",
+      "pdf_sha256": "248ac300344f2d9eeca1d64e6e1f3d79620a36716a7d3eb69f6ee340d34eb9e1"
+    },
+    {
+      "ticker": "VAKBN",
+      "name": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d9b01415fe3340f36e4&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1557008",
+          "changed": null,
+          "published_at": "2026-02-16T18:10:15+03:00"
+        },
+        {
+          "id": "1554978",
+          "changed": null,
+          "published_at": "2026-02-09T18:26:23+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "VAKBN",
+      "name": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d9b01415fe3340f36e4&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1602078",
+          "changed": null,
+          "published_at": "2026-05-06T18:40:20+03:00"
+        },
+        {
+          "id": "1602065",
+          "changed": null,
+          "published_at": "2026-05-06T18:32:15+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "VAKBN",
+      "name": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d9b01415fe3340f36e4&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1645710",
+          "changed": null,
+          "published_at": "2026-08-07T19:21:40+03:00"
+        },
+        {
+          "id": "1645580",
+          "changed": null,
+          "published_at": "2026-08-07T18:28:56+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "VAKBN",
+      "name": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a1415f4d9b01415fe3340f36e4&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1693414",
+          "changed": null,
+          "published_at": "2026-11-05T18:55:02+03:00"
+        },
+        {
+          "id": "1693410",
+          "changed": null,
+          "published_at": "2026-11-05T18:46:31+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "TTKOM",
+      "name": "TÜRK TELEKOMÜNİKASYON A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241e538ab0141ea9c96912c8b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1565981",
+          "changed": null,
+          "published_at": "2026-03-04T18:43:08+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9c81f589019cb7d6ffae684a",
+      "financial_sha256": "b7221bdcc36ff9577a7f04921484e390c94ec3aba602519bb4c32af7a29ad9d1",
+      "pdf_sha256": "94101cd982b3feb6da3cfa01fb867a4b2443a3aac536ab7729299803abd0c3f9"
+    },
+    {
+      "ticker": "TTKOM",
+      "name": "TÜRK TELEKOMÜNİKASYON A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241e538ab0141ea9c96912c8b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1603622",
+          "changed": "DUZENLENEN",
+          "published_at": "2026-05-08T18:26:58+03:00"
+        },
+        {
+          "id": "1602031",
+          "changed": "DUZELTILEN",
+          "published_at": "2026-05-06T18:20:11+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9d7b22d3019e082e5c61363b",
+      "financial_sha256": "12e5a6ed351240ac66ad6e08ffec21225aa7da07a84feb6ba18e8ced159d2f6f",
+      "pdf_sha256": "7b67bac0dd5ed0b9e09f99db79010cdcd4fcd26938ab4b57d184ce29e4cd544a"
+    },
+    {
+      "ticker": "TTKOM",
+      "name": "TÜRK TELEKOMÜNİKASYON A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241e538ab0141ea9c96912c8b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1643963",
+          "changed": null,
+          "published_at": "2026-08-05T21:03:55+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9f52dddc019fd224dab52486",
+      "financial_sha256": "dd9b34ecadb6fa05ce9b23f715163034a79e487d9b61f1c4fde56bd5e499a308",
+      "pdf_sha256": "e1516629a12dd5e9feb270a8648dcbf9eb5c8692aab478ddbb8bac65725f2ba8"
+    },
+    {
+      "ticker": "TTKOM",
+      "name": "TÜRK TELEKOMÜNİKASYON A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a241e538ab0141ea9c96912c8b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1694263",
+          "changed": "DUZENLENEN",
+          "published_at": "2026-11-06T18:27:08+03:00"
+        },
+        {
+          "id": "1692808",
+          "changed": "DUZELTILEN",
+          "published_at": "2026-11-04T20:03:12+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515f01a1b17499051115",
+      "financial_sha256": "15b8dc85f6739d4c8489cdc72f02b2f3528fe77250cf9cc3efb5f1a2b5df0fa1",
+      "pdf_sha256": "bc89ed3414e6d5788889ebd3d827a92948c42d9aff4ee1c596ee910756d73dad"
+    },
+    {
+      "ticker": "ULKER",
+      "name": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a14184e9c901419801438a422b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1569763",
+          "changed": null,
+          "published_at": "2026-03-10T18:15:38+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9cc9d32b019cd785c6391a03",
+      "financial_sha256": "0fe39014afcc8bbe3fb83f729d777630917ff1392e7f8736857740e4c49ec184",
+      "pdf_sha256": "19173435a79caad6c55d000ea6eea8fc8f6bda76fa6ed11f439c3f003f2f040e"
+    },
+    {
+      "ticker": "ULKER",
+      "name": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a14184e9c901419801438a422b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1605190",
+          "changed": null,
+          "published_at": "2026-05-11T18:25:07+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328d9d7b24c9019e113176f666d9",
+      "financial_sha256": "a837455cde3b7ce1e752806185774e2938e65449b4b52a11bdde577437010c91",
+      "pdf_sha256": "ec4a10948cae82419dbd71ed24ecd4e802a620fba848ccec3dc669bf87cf4333"
+    },
+    {
+      "ticker": "ULKER",
+      "name": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a14184e9c901419801438a422b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1652238",
+          "changed": null,
+          "published_at": "2026-08-18T18:27:55+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328c9f52dc4001a01471249a375a",
+      "financial_sha256": "eabd2624c74a0b86eea82359cd14e9b28efd62352838f0d66352715c98e0989f",
+      "pdf_sha256": "cdc49718a27158773b992919d4da68c3bd60b182aa0a596f3a40de5e77ad11c9"
+    },
+    {
+      "ticker": "ULKER",
+      "name": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a14184e9c901419801438a422b&disclosureClass=FR",
+      "exclusion": null,
+      "disclosures": [
+        {
+          "id": "1694209",
+          "changed": null,
+          "published_at": "2026-11-06T18:20:05+03:00"
+        }
+      ],
+      "pdf_url": "https://www.kap.org.tr/tr/api/file/download/4028328da17e515d01a1b13ae4254cf9",
+      "financial_sha256": "8f17517c100554fb3fc896994319e945dd3198d29e59f7debf7043edadd8ece2",
+      "pdf_sha256": "8035b0ee4e6456e3c8ad873d402ed1b6d9a29ef5c2f4629e5f64fc80c45fb837"
+    },
+    {
+      "ticker": "YKBNK",
+      "name": "YAPI VE KREDİ BANKASI A.Ş.",
+      "slot": 0,
+      "end": "2025-12-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef4c01412ae6d6630538&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1552723",
+          "changed": null,
+          "published_at": "2026-02-05T08:02:43+03:00"
+        },
+        {
+          "id": "1552722",
+          "changed": null,
+          "published_at": "2026-02-05T08:02:22+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "YKBNK",
+      "name": "YAPI VE KREDİ BANKASI A.Ş.",
+      "slot": 1,
+      "end": "2026-03-31",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef4c01412ae6d6630538&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1598445",
+          "changed": null,
+          "published_at": "2026-04-29T08:02:28+03:00"
+        },
+        {
+          "id": "1598444",
+          "changed": null,
+          "published_at": "2026-04-29T08:01:51+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "YKBNK",
+      "name": "YAPI VE KREDİ BANKASI A.Ş.",
+      "slot": 2,
+      "end": "2026-06-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef4c01412ae6d6630538&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1639925",
+          "changed": null,
+          "published_at": "2026-07-31T08:01:12+03:00"
+        },
+        {
+          "id": "1639924",
+          "changed": null,
+          "published_at": "2026-07-31T08:00:31+03:00"
+        }
+      ]
+    },
+    {
+      "ticker": "YKBNK",
+      "name": "YAPI VE KREDİ BANKASI A.Ş.",
+      "slot": 3,
+      "end": "2026-09-30",
+      "listing_url": "https://www.kap.org.tr/tr/bildirim-sorgu-sonuc?member=4028e4a240f2ef4c01412ae6d6630538&disclosureClass=FR",
+      "exclusion": "Banka",
+      "disclosures": [
+        {
+          "id": "1691273",
+          "changed": null,
+          "published_at": "2026-11-03T08:01:29+03:00"
+        },
+        {
+          "id": "1691272",
+          "changed": null,
+          "published_at": "2026-11-03T08:01:08+03:00"
+        }
+      ]
+    }
+  ]
+}

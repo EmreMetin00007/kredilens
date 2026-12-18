@@ -1,0 +1,4 @@
+beautifulsoup4==4.15.0
+lxml==6.2.1
+PyMuPDF==2.2
+jsonschema==4.26.0

@@ -1,0 +1,501 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KrediLens pilot kredi notu v1",
+  "type": "object",
+  "properties": {
+    "company_ticker": {
+      "enum": [
+        "FROTO",
+        "TUPRS",
+        "ARCLK",
+        "EREGL",
+        "SISE"
+      ]
+    },
+    "period": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}/(03|06|09|12)$"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "kap_disclosure_id": {
+          "type": "string",
+          "pattern": "^[0-9]{7}$"
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pdf_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "published_at": {
+          "type": "string",
+          "minLength": 1
+        },
+        "currency": {
+          "const": "TRY"
+        },
+        "unit_multiplier": {
+          "const": 1000
+        },
+        "consolidation": {
+          "const": "Konsolide"
+        },
+        "audit": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "opinion": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "excerpt": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "type",
+                "opinion"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "html_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "pdf_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "kap_disclosure_id",
+        "url",
+        "pdf_url",
+        "published_at",
+        "currency",
+        "unit_multiplier",
+        "consolidation",
+        "audit",
+        "html_sha256",
+        "pdf_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "prior_year_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "method": {
+      "const": "rules-v1"
+    },
+    "review_required": {
+      "const": true
+    },
+    "risk_score_100": {
+      "type": "null"
+    },
+    "overall_credit_signal": {
+      "enum": [
+        "REVIEW",
+        "WATCHLIST"
+      ]
+    },
+    "key_metrics_verified": {
+      "type": "object",
+      "properties": {
+        "current_ratio": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "net_working_capital_try_m": {
+          "type": "number"
+        },
+        "short_term_debt_share": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "total_financial_debt_try_m": {
+          "type": "number"
+        },
+        "net_debt_try_m": {
+          "type": "number"
+        },
+        "ebitda_ttm_try_m": {
+          "type": "number"
+        },
+        "net_debt_to_ebitda": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "issuer_adjusted_net_debt_to_ebitda": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "interest_coverage_ytd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "interest_expense_ytd_try_m": {
+          "type": "number"
+        },
+        "operating_cash_flow_ytd_try_m": {
+          "type": "number"
+        },
+        "fx_net_position_try_m": {
+          "type": "number"
+        },
+        "fx_after_additional_hedges_try_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "related_trade_receivables_share": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "current_ratio",
+        "net_working_capital_try_m",
+        "short_term_debt_share",
+        "total_financial_debt_try_m",
+        "net_debt_try_m",
+        "ebitda_ttm_try_m",
+        "net_debt_to_ebitda",
+        "issuer_adjusted_net_debt_to_ebitda",
+        "interest_coverage_ytd",
+        "interest_expense_ytd_try_m",
+        "operating_cash_flow_ytd_try_m",
+        "fx_net_position_try_m",
+        "fx_after_additional_hedges_try_m",
+        "related_trade_receivables_share"
+      ],
+      "additionalProperties": false
+    },
+    "red_flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "enum": [
+              "INTEREST_COVERAGE",
+              "LIQUIDITY",
+              "REFINANCING",
+              "OPERATING_CASH_FLOW",
+              "RELATED_PARTY",
+              "LEVERAGE"
+            ]
+          },
+          "severity": {
+            "enum": [
+              "MEDIUM",
+              "HIGH"
+            ]
+          },
+          "finding": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metric": {
+            "enum": [
+              "current_ratio",
+              "net_working_capital_try_m",
+              "short_term_debt_share",
+              "total_financial_debt_try_m",
+              "net_debt_try_m",
+              "ebitda_ttm_try_m",
+              "net_debt_to_ebitda",
+              "issuer_adjusted_net_debt_to_ebitda",
+              "interest_coverage_ytd",
+              "interest_expense_ytd_try_m",
+              "operating_cash_flow_ytd_try_m",
+              "fx_net_position_try_m",
+              "fx_after_additional_hedges_try_m",
+              "related_trade_receivables_share"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "footnote_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_quote": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "category",
+          "severity",
+          "finding",
+          "metric",
+          "evidence_ids",
+          "footnote_ref",
+          "evidence_quote"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "positive_factors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "credit_committee_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kap_facts": {
+      "type": "object",
+      "properties": {},
+      "required": [
+        "assets",
+        "liabilities",
+        "equity",
+        "current_assets",
+        "current_liabilities",
+        "short",
+        "due",
+        "long",
+        "cash",
+        "cfo",
+        "da",
+        "operating",
+        "other_income",
+        "other_expense",
+        "related_trade",
+        "trade"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "raw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": "integer"
+          },
+          "column": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tag": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string"
+          },
+          "prior_ytd": {
+            "type": "object",
+            "properties": {
+              "raw": {
+                "type": "string",
+                "minLength": 1
+              },
+              "value": {
+                "type": "integer"
+              },
+              "column": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "raw",
+              "value",
+              "column"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "raw",
+          "value",
+          "column",
+          "tag",
+          "title",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "pdf_facts": {
+      "type": "object",
+      "properties": {},
+      "required": [
+        "fx",
+        "interest"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "start_line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "raw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": "integer"
+          },
+          "column": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "page",
+          "note",
+          "start_line",
+          "rows",
+          "raw",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "notes": {
+      "type": "object",
+      "properties": {},
+      "required": [
+        "maturity",
+        "fx",
+        "related",
+        "collateral",
+        "litigation",
+        "basis"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "start_line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "coefficient": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "page",
+          "note",
+          "start_line",
+          "rows"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "company_ticker",
+    "period",
+    "source",
+    "prior_year_source",
+    "method",
+    "review_required",
+    "risk_score_100",
+    "overall_credit_signal",
+    "key_metrics_verified",
+    "red_flags",
+    "positive_factors",
+    "limitations",
+    "credit_committee_summary",
+    "kap_facts",
+    "pdf_facts",
+    "notes"
+  ],
+  "additionalProperties": false
+}
